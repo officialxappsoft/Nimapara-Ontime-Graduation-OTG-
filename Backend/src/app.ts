@@ -44,6 +44,9 @@ export function createApp(): express.Express {
     }),
   );
   app.use(express.json({ limit: "1mb" }));
+  app.get("/", (_req, res) => {
+    res.json({ success: true, message: "OTG API is running" });
+  });
   app.use(async (_req, _res, next) => {
     try {
       await connectDatabase();
