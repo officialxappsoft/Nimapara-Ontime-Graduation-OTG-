@@ -10,21 +10,42 @@ export function createApp(): express.Express {
   const app = express();
   const origins = [
     ...new Set(
-      [...env.corsOrigin.split(","), "http://localhost:5173", "http://127.0.0.1:5173"]
+      [
+        ...env.corsOrigin.split(","),
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "https://nimapara-ontime-graduation-otg-1y9d.vercel.app",
+      ]
         .map((origin) => origin.trim())
         .filter((origin) => origin.length > 0),
     ),
   ];
 
+  function isAllowedOrigin(requestOrigin: string): boolean {
+    if (
+      origins.includes(requestOrigin) ||
+      requestOrigin.startsWith("http://localhost:") ||
+      requestOrigin.startsWith("http://127.0.0.1:")
+    ) {
+      return true;
+    }
+
+    try {
+      const url = new URL(requestOrigin);
+      return (
+        url.protocol === "https:" &&
+        url.hostname.endsWith(".vercel.app") &&
+        url.hostname.startsWith("nimapara-ontime-graduation")
+      );
+    } catch {
+      return false;
+    }
+  }
+
   app.disable("x-powered-by");
   app.use((req, res, next) => {
     const requestOrigin = req.header("origin");
-    if (
-      requestOrigin &&
-      (origins.includes(requestOrigin) ||
-        requestOrigin.startsWith("http://localhost:") ||
-        requestOrigin.startsWith("http://127.0.0.1:"))
-    ) {
+    if (requestOrigin && isAllowedOrigin(requestOrigin)) {
       res.setHeader("Access-Control-Allow-Origin", requestOrigin);
       res.setHeader("Vary", "Origin");
       res.setHeader("Access-Control-Allow-Methods", "GET,OPTIONS");
@@ -40,7 +61,13 @@ export function createApp(): express.Express {
   });
   app.use(
     cors({
-      origin: origins,
+      origin(requestOrigin, callback) {
+        if (!requestOrigin || isAllowedOrigin(requestOrigin)) {
+          callback(null, true);
+          return;
+        }
+        callback(null, false);
+      },
     }),
   );
   app.use(express.json({ limit: "1mb" }));
