@@ -58,9 +58,3 @@ export function createApp(): express.Express {
 
   return app;
 }
-
-const app = createApp();
-
-export default function handler(req: express.Request, res: express.Response): void {
-  app(req, res);
-}
