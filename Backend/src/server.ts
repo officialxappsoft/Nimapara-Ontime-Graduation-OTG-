@@ -2,6 +2,11 @@ import { connectDatabase, disconnectDatabase } from "./config/db.js";
 import { env } from "./config/env.js";
 import { createApp } from "./app.js";
 
+process.on("unhandledRejection", (error: unknown) => {
+  const message = error instanceof Error ? error.message : "Unhandled rejection";
+  console.error(message.replace(/mongodb(?:\+srv)?:\/\/\S+/gi, "mongodb://[redacted]"));
+});
+
 const app = createApp();
 
 export default app;

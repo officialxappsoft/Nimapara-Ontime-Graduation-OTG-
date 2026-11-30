@@ -17,6 +17,27 @@ export function createApp(): express.Express {
   ];
 
   app.disable("x-powered-by");
+  app.use((req, res, next) => {
+    const requestOrigin = req.header("origin");
+    if (
+      requestOrigin &&
+      (origins.includes(requestOrigin) ||
+        requestOrigin.startsWith("http://localhost:") ||
+        requestOrigin.startsWith("http://127.0.0.1:"))
+    ) {
+      res.setHeader("Access-Control-Allow-Origin", requestOrigin);
+      res.setHeader("Vary", "Origin");
+      res.setHeader("Access-Control-Allow-Methods", "GET,OPTIONS");
+      res.setHeader("Access-Control-Allow-Headers", "Content-Type");
+    }
+
+    if (req.method === "OPTIONS") {
+      res.status(204).end();
+      return;
+    }
+
+    next();
+  });
   app.use(
     cors({
       origin: origins,

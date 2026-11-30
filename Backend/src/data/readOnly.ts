@@ -15,12 +15,16 @@ function requireClient() {
 
 /** Lists collection names. This does not create a database or collection. */
 export async function listCollectionNames(databaseName: string): Promise<Set<string>> {
-  const listed = await requireClient()
-    .db(databaseName)
-    .listCollections({}, { nameOnly: true })
-    .toArray();
+  try {
+    const listed = await requireClient()
+      .db(databaseName)
+      .listCollections({}, { nameOnly: true })
+      .toArray();
 
-  return new Set(listed.map((collection) => collection.name));
+    return new Set(listed.map((collection) => collection.name));
+  } catch {
+    return new Set();
+  }
 }
 
 /**

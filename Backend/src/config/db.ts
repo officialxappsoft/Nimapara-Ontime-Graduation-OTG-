@@ -12,6 +12,10 @@ mongoose.set("autoCreate", false);
  */
 let connecting: Promise<void> | null = null;
 
+mongoose.connection.on("error", () => {
+  connecting = null;
+});
+
 export function connectDatabase(): Promise<void> {
   if (!env.mongoUri) {
     return Promise.reject(new ApiError(503, "MONGO_URI is not configured on the server."));
