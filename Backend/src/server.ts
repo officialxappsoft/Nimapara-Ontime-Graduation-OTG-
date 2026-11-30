@@ -2,11 +2,22 @@ import { connectDatabase, disconnectDatabase } from "./config/db.js";
 import { env } from "./config/env.js";
 import { createApp } from "./app.js";
 
-async function main(): Promise<void> {
+const app = createApp();
+
+export default app;
+
+if (!process.env.VERCEL) {
+  startLocalServer().catch((error: unknown) => {
+    const message = error instanceof Error ? error.message : "Unknown startup error";
+    console.error(env.mongoUri ? message.replaceAll(env.mongoUri, "[redacted]") : message);
+    process.exit(1);
+  });
+}
+
+async function startLocalServer(): Promise<void> {
   await connectDatabase();
   console.log("MongoDB connected");
 
-  const app = createApp();
   const server = app.listen(env.port, () => {
     console.log(`OTG API listening on http://localhost:${env.port}`);
   });
@@ -35,9 +46,3 @@ async function main(): Promise<void> {
   process.once("SIGINT", shutdown);
   process.once("SIGTERM", shutdown);
 }
-
-main().catch((error: unknown) => {
-  const message = error instanceof Error ? error.message : "Unknown startup error";
-  console.error(message.replaceAll(env.mongoUri, "[redacted]"));
-  process.exit(1);
-});

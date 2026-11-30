@@ -4,7 +4,7 @@ import { z } from "zod";
 const envSchema = z.object({
   NODE_ENV: z.enum(["development", "production", "test"]).default("development"),
   PORT: z.coerce.number().int().positive().default(5000),
-  MONGO_URI: z.string().trim().min(1, "MONGO_URI is required"),
+  MONGO_URI: z.string().trim().default(""),
   CORS_ORIGIN: z.string().trim().min(1).default("http://localhost:5173"),
 });
 

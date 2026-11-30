@@ -1,4 +1,5 @@
 import mongoose from "mongoose";
+import { ApiError } from "../utils/ApiError.js";
 import { env } from "./env.js";
 
 mongoose.set("strictQuery", true);
@@ -9,12 +10,35 @@ mongoose.set("autoCreate", false);
  * Opens a connection without creating collections or indexes.
  * Existing databases, collections, and records are left unchanged.
  */
-export async function connectDatabase(): Promise<void> {
-  await mongoose.connect(env.mongoUri, {
-    autoIndex: false,
-    autoCreate: false,
-    bufferCommands: false,
-  });
+let connecting: Promise<void> | null = null;
+
+export function connectDatabase(): Promise<void> {
+  if (!env.mongoUri) {
+    return Promise.reject(new ApiError(503, "MONGO_URI is not configured on the server."));
+  }
+
+  if (mongoose.connection.readyState === mongoose.ConnectionStates.connected) {
+    return Promise.resolve();
+  }
+
+  if (!connecting) {
+    connecting = mongoose
+      .connect(env.mongoUri, {
+        autoIndex: false,
+        autoCreate: false,
+        bufferCommands: false,
+        serverSelectionTimeoutMS: 8000,
+      })
+      .then(() => undefined)
+      .catch((error: unknown) => {
+        connecting = null;
+        const text = error instanceof Error ? error.message : "Database connection failed";
+        console.error(text.replace(/mongodb(?:\+srv)?:\/\/\S+/gi, "mongodb://[redacted]"));
+        throw new ApiError(503, "The database could not be reached.");
+      });
+  }
+
+  return connecting;
 }
 
 export async function disconnectDatabase(): Promise<void> {
