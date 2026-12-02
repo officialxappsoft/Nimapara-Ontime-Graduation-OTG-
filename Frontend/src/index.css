@@ -178,12 +178,76 @@ h1 {
   min-width: 820px;
 }
 
-.otg-table.names {
-  min-width: 520px;
+.roster-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
 }
 
-.otg-table td.student-name {
+.roster-kicker {
+  margin: 0 0 4px;
+  color: #627d98;
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: 0.2px;
+}
+
+.roster-count {
+  display: grid;
+  justify-items: end;
+  min-width: 88px;
+  margin: 0;
+  padding: 10px 14px;
+  border: 1px solid #d9e2ec;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.roster-count strong {
+  color: #102a43;
+  font-size: 22px;
+  line-height: 1.1;
+}
+
+.roster-count span {
+  color: #627d98;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.3px;
+}
+
+.otg-table.names {
+  min-width: 0;
+}
+
+.otg-table.names th.serial,
+.otg-table.names td.serial {
+  width: 72px;
+  color: #7b8b9a;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.otg-table.names th:last-child,
+.otg-table.names td.student-name {
   text-align: left;
+  padding-left: 22px;
+}
+
+.otg-table.names td.student-name {
+  color: #102a43;
+  font-weight: 650;
+  letter-spacing: 0.2px;
+}
+
+.otg-table.names tbody tr:nth-child(even) td {
+  background: #f8fbfd;
+}
+
+.otg-table.names tbody tr:hover td {
+  background: #eef6f6;
 }
 
 .otg-table th,
@@ -360,5 +424,13 @@ footer p + p {
 
   .otg-table {
     min-width: 680px;
+  }
+
+  .otg-table.names {
+    min-width: 0;
+  }
+
+  .roster-head {
+    align-items: flex-start;
   }
 }

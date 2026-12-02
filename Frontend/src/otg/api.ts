@@ -1,7 +1,9 @@
 import type { OtgOverview, SemesterReport } from "./types.ts";
 
-const apiBase =
-  import.meta.env.VITE_API_BASE_URL || "https://nimapara-ontime-graduation-otg.vercel.app";
+const deployedApi = "https://nimapara-ontime-graduation-otg.vercel.app";
+const apiBase = import.meta.env.DEV
+  ? ""
+  : import.meta.env.VITE_API_BASE_URL || deployedApi;
 
 async function readJson<T>(path: string, signal?: AbortSignal): Promise<T> {
   const response = await fetch(`${apiBase}${path}`, { signal });

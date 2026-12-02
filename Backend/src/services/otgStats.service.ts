@@ -169,8 +169,16 @@ async function loadSnapshot(): Promise<OtgSnapshot> {
     listCollectionNames(COLLEGE_RESULT_DB),
   ]);
 
-  if (!studentManagementCollections.has("ugstudents") && repairCollections.has("2024batch-UG")) {
-    return loadRepairSnapshot(repairCollections);
+  if (!studentManagementCollections.has("ugstudents")) {
+    const repair = new Set([
+      ...repairCollections,
+      "2024batch-UG",
+      "firstsem-2024",
+      "2nd-sem-2024",
+      "3rd-sem-2024",
+      "1st-sem-2025",
+    ]);
+    return loadRepairSnapshot(repair);
   }
 
   async function readIfPresent(

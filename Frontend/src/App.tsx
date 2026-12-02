@@ -179,6 +179,7 @@ function App() {
             department={selectedDepartment}
             stream={selectedStream}
             semester={screen.semester}
+            year={selectedRow.yearOfAdmission}
             onBack={() =>
               setScreen({
                 kind: "departments",
@@ -517,39 +518,50 @@ function StudentList({
   department,
   stream,
   semester,
+  year,
   onBack,
 }: {
   department: DepartmentRow;
   stream: StreamRow;
   semester: number;
+  year: string | null;
   onBack: () => void;
 }) {
   const names = department.students ?? [];
 
   return (
-    <section>
+    <section className="roster">
       <BackButton label={`Back to ${stream.stream}`} onClick={onBack} />
-      <h1 className="result-title">
-        {resultTitle(semester)}, {stream.stream}, {department.department}
-      </h1>
+      <div className="roster-head">
+        <div>
+          <p className="roster-kicker">
+            Admission year {year ?? "—"} · {stream.stream} · Semester {romanSemester(semester)}
+          </p>
+          <h1>{department.department}</h1>
+        </div>
+        <p className="roster-count">
+          <strong>{formatCount(names.length)}</strong>
+          <span>{names.length === 1 ? "Student" : "Students"}</span>
+        </p>
+      </div>
       <div className="table-wrap">
         <table className="otg-table names">
           <thead>
             <tr>
-              <th>Department</th>
+              <th className="serial">No.</th>
               <th>Name of the Student</th>
             </tr>
           </thead>
           <tbody>
             {names.length === 0 ? (
               <tr>
-                <td>{department.department}</td>
+                <td className="serial">—</td>
                 <td className="student-name">No student names are stored for this department.</td>
               </tr>
             ) : (
               names.map((name, index) => (
                 <tr key={`${department.department}-${index}`}>
-                  <td>{department.department}</td>
+                  <td className="serial">{String(index + 1).padStart(2, "0")}</td>
                   <td className="student-name">{name}</td>
                 </tr>
               ))
