@@ -178,6 +178,14 @@ h1 {
   min-width: 820px;
 }
 
+.otg-table.names {
+  min-width: 520px;
+}
+
+.otg-table td.student-name {
+  text-align: left;
+}
+
 .otg-table th,
 .otg-table td {
   padding: 14px 16px;

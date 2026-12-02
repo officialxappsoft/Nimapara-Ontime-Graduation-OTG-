@@ -12,6 +12,7 @@ export type DepartmentStatistic = {
   department: string;
   studentsAdmittedInFirstSemester: number;
   percentageOfStudentsPassed: number | null;
+  students: string[];
 };
 
 export type StreamStatistic = {
@@ -72,6 +73,7 @@ export type OtgOverview = {
 type StudentRow = {
   id: string;
   roll: string | null;
+  name: string | null;
   department: string | null;
   feeStream: string | null;
   feeYearLevel: string | null;
@@ -86,6 +88,7 @@ type MarksheetRow = {
 
 type SheetRow = {
   roll: string | null;
+  name: string | null;
   department: string | null;
   classification: string | null;
   batch: string | null;
@@ -172,6 +175,7 @@ function streamStatistics(
 type DepartmentPerson = {
   stream: ProgrammeStream | null;
   department: string | null;
+  name?: string | null;
   classification?: string | null;
 };
 
@@ -217,11 +221,15 @@ function withDepartments(
                 classification: row.classification ?? null,
               })),
             );
+      const admittedStudents = admitted.get(department) ?? [];
       return {
         department,
-        studentsAdmittedInFirstSemester: admitted.get(department)?.length ?? 0,
+        studentsAdmittedInFirstSemester: admittedStudents.length,
         percentageOfStudentsPassed:
           tally === null || tally.total === 0 ? null : percentage(tally.passed, tally.total),
+        students: admittedStudents
+          .flatMap((row) => (row.name ? [row.name] : []))
+          .sort((left, right) => left.localeCompare(right, undefined, { sensitivity: "base" })),
       };
     });
 
@@ -500,7 +508,7 @@ function build2025Batch(snapshot: OtgSnapshot): CohortStatistic | null {
       admissions.push(row);
       programmes.push(stream);
       if (stream && row.roll) streamByRoll.set(row.roll, stream);
-      people.push({ stream, department: row.department, classification: row.classification });
+      people.push({ stream, department: row.department, name: row.name, classification: row.classification });
     }
     const admittedByStream = admissionCounts(programmes);
     const semester = sheetSemester(1, source, admissions, streamByRoll, admittedByStream, admissions.length);
@@ -727,6 +735,7 @@ function build2024Batch(snapshot: OtgSnapshot, missingInformation: string[]): Co
   const admittedPeople = students.map((student) => ({
     stream: streamByStudentId.get(student.id) ?? null,
     department: student.department,
+    name: student.name,
   }));
   for (const semester of ordered) {
     if (semester.status !== "declared") continue;

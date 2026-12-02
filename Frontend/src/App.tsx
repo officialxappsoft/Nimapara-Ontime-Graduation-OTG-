@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { fetchOtgList, fetchPreviousSemesters } from "./otg/api.ts";
 import { formatCount, formatPercent, romanSemester, semesterLabel } from "./otg/format.ts";
-import type { OtgListRow, OtgOverview, Screen, SemesterReport, StreamRow } from "./otg/types.ts";
+import type { DepartmentRow, OtgListRow, OtgOverview, Screen, SemesterReport, StreamRow } from "./otg/types.ts";
 
 function App() {
   const [screen, setScreen] = useState<Screen>({ kind: "list" });
@@ -16,6 +16,7 @@ function App() {
     const cached =
       screen.kind === "streams" ||
       screen.kind === "departments" ||
+      screen.kind === "students" ||
       (screen.kind === "list" && overview !== null) ||
       (screen.kind === "semesters" && reports[screen.year] !== undefined);
     if (cached) {
@@ -51,8 +52,12 @@ function App() {
     return () => controller.abort();
   }, [overview, reports, screen]);
 
-  const selectedYear = screen.kind === "streams" || screen.kind === "departments" ? screen.year : null;
-  const selectedSemester = screen.kind === "streams" || screen.kind === "departments" ? screen.semester : null;
+  const selectedYear =
+    screen.kind === "streams" || screen.kind === "departments" || screen.kind === "students" ? screen.year : null;
+  const selectedSemester =
+    screen.kind === "streams" || screen.kind === "departments" || screen.kind === "students"
+      ? screen.semester
+      : null;
   const selectedRow = selectedYear
     ? overview?.rows.find((row) => row.yearOfAdmission === selectedYear)
     : undefined;
@@ -66,8 +71,12 @@ function App() {
           ? selectedRow.streams
           : undefined;
   const selectedStream =
-    screen.kind === "departments"
+    screen.kind === "departments" || screen.kind === "students"
       ? selectedStreams?.find((stream) => stream.stream === screen.stream)
+      : undefined;
+  const selectedDepartment =
+    screen.kind === "students"
+      ? selectedStream?.departments.find((department) => department.department === screen.department)
       : undefined;
 
   return (
@@ -149,6 +158,33 @@ function App() {
                 kind: "streams",
                 year: screen.year,
                 semester: screen.semester,
+                back: screen.back,
+              })
+            }
+            onOpenStudents={(department) =>
+              setScreen({
+                kind: "students",
+                year: screen.year,
+                semester: screen.semester,
+                stream: screen.stream,
+                department,
+                back: screen.back,
+              })
+            }
+          />
+        ) : null}
+
+        {!loading && !error && screen.kind === "students" && selectedRow && selectedStream && selectedDepartment ? (
+          <StudentList
+            department={selectedDepartment}
+            stream={selectedStream}
+            semester={screen.semester}
+            onBack={() =>
+              setScreen({
+                kind: "departments",
+                year: screen.year,
+                semester: screen.semester,
+                stream: screen.stream,
                 back: screen.back,
               })
             }
@@ -417,11 +453,13 @@ function DepartmentList({
   stream,
   semester,
   onBack,
+  onOpenStudents,
 }: {
   row: OtgListRow;
   stream: StreamRow;
   semester: number;
   onBack: () => void;
+  onOpenStudents: (department: string) => void;
 }) {
   return (
     <section>
@@ -447,11 +485,75 @@ function DepartmentList({
                 <td>{row.district}</td>
                 <td>{row.collegeName}, Nimapara</td>
                 <td>{row.yearOfAdmission ?? "—"}</td>
-                <td>{department.department}</td>
-                <td>{formatCount(department.studentsAdmittedInFirstSemester)}</td>
+                <td>
+                  <button
+                    type="button"
+                    className="figure"
+                    onClick={() => onOpenStudents(department.department)}
+                  >
+                    {department.department}
+                  </button>
+                </td>
+                <td>
+                  <button
+                    type="button"
+                    className="figure"
+                    onClick={() => onOpenStudents(department.department)}
+                  >
+                    {formatCount(department.studentsAdmittedInFirstSemester)}
+                  </button>
+                </td>
                 <td>{formatPercent(department.percentageOfStudentsPassed)}</td>
               </tr>
             ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  );
+}
+
+function StudentList({
+  department,
+  stream,
+  semester,
+  onBack,
+}: {
+  department: DepartmentRow;
+  stream: StreamRow;
+  semester: number;
+  onBack: () => void;
+}) {
+  const names = department.students ?? [];
+
+  return (
+    <section>
+      <BackButton label={`Back to ${stream.stream}`} onClick={onBack} />
+      <h1 className="result-title">
+        {resultTitle(semester)}, {stream.stream}, {department.department}
+      </h1>
+      <div className="table-wrap">
+        <table className="otg-table names">
+          <thead>
+            <tr>
+              <th>Department</th>
+              <th>Name of the Student</th>
+            </tr>
+          </thead>
+          <tbody>
+            {names.length === 0 ? (
+              <tr>
+                <td>{department.department}</td>
+                <td className="student-name">No student names are stored for this department.</td>
+              </tr>
+            ) : (
+              names.map((name, index) => (
+                <tr key={`${department.department}-${index}`}>
+                  <td>{department.department}</td>
+                  <td className="student-name">{name}</td>
+                </tr>
+              ))
+            )}
           </tbody>
         </table>
       </div>

@@ -2,6 +2,7 @@ export type DepartmentRow = {
   department: string;
   studentsAdmittedInFirstSemester: number;
   percentageOfStudentsPassed: number | null;
+  students: string[];
 };
 
 export type StreamRow = {
@@ -58,4 +59,12 @@ export type Screen =
   | { kind: "list" }
   | { kind: "semesters"; year: string }
   | { kind: "streams"; year: string; semester: number; back: "list" | "semesters" }
-  | { kind: "departments"; year: string; semester: number; stream: StreamRow["stream"]; back: "list" | "semesters" };
+  | { kind: "departments"; year: string; semester: number; stream: StreamRow["stream"]; back: "list" | "semesters" }
+  | {
+      kind: "students";
+      year: string;
+      semester: number;
+      stream: StreamRow["stream"];
+      department: string;
+      back: "list" | "semesters";
+    };

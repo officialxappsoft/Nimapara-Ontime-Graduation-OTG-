@@ -46,6 +46,12 @@ function usableRoll(value: string | null): string | null {
   return value;
 }
 
+function personName(value: string | null): string | null {
+  if (value === null) return null;
+  if (/^(name|name of the students|student name)$/i.test(value)) return null;
+  return value;
+}
+
 function isHeader(department: string | null, roll: string | null): boolean {
   if (roll === null) return true;
   return department?.toLowerCase() === "department";
@@ -55,6 +61,7 @@ function toStudent(document: Record<string, unknown>, rollKey: string): StudentR
   return {
     id: readId(document._id) ?? "",
     roll: usableRoll(readString(document, rollKey)),
+    name: personName(readString(document, "name") ?? readString(document, "Name")),
     department: readString(document, "Department"),
     feeStream: readString(document, "feeStream"),
     feeYearLevel: readString(document, "feeYearLevel"),
@@ -69,6 +76,11 @@ function toSheet(
   const roll = usableRoll(readString(document, "Autonomous Roll No"));
   return {
     roll,
+    name: personName(
+      readString(document, "name") ??
+        readString(document, "Name") ??
+        readString(document, "Name of the Students"),
+    ),
     department,
     classification: classificationKey
       ? readString(document, classificationKey) ?? readString(document, "classification")
@@ -103,6 +115,7 @@ function fromRepairResult(document: Record<string, unknown>): Record<string, unk
 async function loadRepairSnapshot(repairCollections: Set<string>): Promise<OtgSnapshot> {
   const projection = {
     autonomousRollNo: 1,
+    name: 1,
     department: 1,
     stream: 1,
     classification: 1,
@@ -173,6 +186,9 @@ async function loadSnapshot(): Promise<OtgSnapshot> {
 
   const sheetProjection = {
     "Autonomous Roll No": 1,
+    name: 1,
+    Name: 1,
+    "Name of the Students": 1,
     Department: 1,
     Classification: 1,
     classification: 1,
@@ -211,6 +227,8 @@ async function loadSnapshot(): Promise<OtgSnapshot> {
     readIfPresent(STUDENT_MANAGEMENT_DB, "ugstudents", studentManagementCollections.has("ugstudents"), {
       _id: 1,
       "Autonomous Roll No": 1,
+      name: 1,
+      Name: 1,
       Department: 1,
       feeStream: 1,
       feeYearLevel: 1,
