@@ -1,0 +1,6001 @@
+[
+  {
+    "Roll No": "BA25-001",
+    "Father's Name": "SOMANATH MOHARANA",
+    "Mother's Name": "MAMATA MOHARANA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-002",
+    "Father's Name": "SARAT CHANDRA SENAPATI",
+    "Mother's Name": "KABITA SENAPATI",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-003",
+    "Father's Name": "MAHENDRA KUMAR SAHOO",
+    "Mother's Name": "ARATI SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-004",
+    "Father's Name": "SURENDRA NAYAK",
+    "Mother's Name": "PAKEI NAYAK",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-005",
+    "Father's Name": "BIJAYA KUMAR BARAL",
+    "Mother's Name": "SMITARANI BARAL",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-006",
+    "Father's Name": "RAMACHANDRA SAHANI",
+    "Mother's Name": "GITANJALI SAHANI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-007",
+    "Father's Name": "ACHUTANANDA JENA",
+    "Mother's Name": "JHARANA JENA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-008",
+    "Father's Name": "GHANASHYAM DEBATA",
+    "Mother's Name": "MAMATA DEBATA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-009",
+    "Father's Name": "SUNDAR NARAYAN NANDA",
+    "Mother's Name": "PRIYAMBADA NANDA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-010",
+    "Father's Name": "SUKANTA KUMAR DIKHIT",
+    "Mother's Name": "MITARANI DIKHIT",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-011",
+    "Father's Name": "BASUDEB SAHOO",
+    "Mother's Name": "GITANJALI SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-012",
+    "Father's Name": "DUSASAN SAHOO",
+    "Mother's Name": "PRIYATAMA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-013",
+    "Father's Name": "BIJAYA BEHERA",
+    "Mother's Name": "DALI BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-015",
+    "Father's Name": "NARAN BEHERA",
+    "Mother's Name": "SANJUKTA BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-016",
+    "Father's Name": "DURYODHAN PRADHAN",
+    "Mother's Name": "SUSAMA PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-017",
+    "Father's Name": "TRINATH DAS",
+    "Mother's Name": "SAGARIKA DAS",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-018",
+    "Father's Name": "LALMOHAN OJHA",
+    "Mother's Name": "BASANTI OJHA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-019",
+    "Father's Name": "PRAKASH CHANDRA PAL",
+    "Mother's Name": "BHARATI PAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-020",
+    "Father's Name": "AKSHAY BARIK",
+    "Mother's Name": "SUKANTI BARIK",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-021",
+    "Father's Name": "NRUSINGH SWAIN",
+    "Mother's Name": "MAMATA SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-022",
+    "Father's Name": "MAHENDRA SAHOO",
+    "Mother's Name": "SABITA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-023",
+    "Father's Name": "SUDHANSU SEKHAR PADHY",
+    "Mother's Name": "LAXMIPRIYA PADHY",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-024",
+    "Father's Name": "BISWANATH SAHOO",
+    "Mother's Name": "JHUNILATA SAHOO",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-025",
+    "Father's Name": "MANORANJAN BEHERA",
+    "Mother's Name": "RINA BHOI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-026",
+    "Father's Name": "MANGARAJ MUDULI",
+    "Mother's Name": "MANORAMA MUDULI",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-027",
+    "Father's Name": "SUSHANTA BHATTA",
+    "Mother's Name": "BHANUPRIYA BHATTA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-028",
+    "Father's Name": "ARATA SWAIN",
+    "Mother's Name": "JHUNA SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-029",
+    "Father's Name": "PRASANTA KUMAR MUDULI",
+    "Mother's Name": "MALATI MUDULI",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-030",
+    "Father's Name": "SUDARSAN JENA",
+    "Mother's Name": "ARATI JENA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-031",
+    "Father's Name": "ARTTATRANA DAS",
+    "Mother's Name": "JHARANA DAS",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-032",
+    "Father's Name": "SUBRAT RANJAN MOHARANA",
+    "Mother's Name": "MANASI MOHARANA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-033",
+    "Father's Name": "ALOKA SWAIN",
+    "Mother's Name": "SASMITA SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-034",
+    "Father's Name": "UPENDRA BEHERA",
+    "Mother's Name": "PRATIMA BEHERA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-035",
+    "Father's Name": "RABINDRA PATRA",
+    "Mother's Name": "SWARNALATA PATRA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-037",
+    "Father's Name": "SATYABRATA SAHOO",
+    "Mother's Name": "JAYASHREE BISWAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-038",
+    "Father's Name": "LATE ARUNA MAJHI",
+    "Mother's Name": "ANJANA MAJHI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-039",
+    "Father's Name": "SIRISH KUMAR NAYAK",
+    "Mother's Name": "SARASWATI NAYAK",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-040",
+    "Father's Name": "RADHASHYAM JENA",
+    "Mother's Name": "JAYANTI JENA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-041",
+    "Father's Name": "DUSASAN SENAPATI",
+    "Mother's Name": "DALI SENAPATI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-042",
+    "Father's Name": "LOKANATH MOHAPATRA",
+    "Mother's Name": "PARBATI MOHAPATRA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-043",
+    "Father's Name": "RAJKISHOR JENA",
+    "Mother's Name": "PREMALATA JENA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-044",
+    "Father's Name": "KESHAB CHANDRA NAYAK",
+    "Mother's Name": "KANAKA NAYAK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-045",
+    "Father's Name": "PRADYUMNA RATH",
+    "Mother's Name": "PADMABATI RATH",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-046",
+    "Father's Name": "PURNA CHANDRA PRUSTY",
+    "Mother's Name": "PARBATI PRUSTY",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-047",
+    "Father's Name": "JATADHARI BEHERA",
+    "Mother's Name": "JYOTSNARANI BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-048",
+    "Father's Name": "GANESH JENA",
+    "Mother's Name": "RASMITA JENA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-049",
+    "Father's Name": "SURENDRA NAYAK",
+    "Mother's Name": "SWORNALATA NAYAK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-050",
+    "Father's Name": "SURESH CHANDRA MISHRA",
+    "Mother's Name": "SMITA MISHRA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-051",
+    "Father's Name": "BASANTA KUMAR BEHERA",
+    "Mother's Name": "TILOTAMA BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-052",
+    "Father's Name": "SANJAY NAYAK",
+    "Mother's Name": "SUMITRA NAYAK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-053",
+    "Father's Name": "SUBAS PRADHAN",
+    "Mother's Name": "PUJA PRADHAN",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-054",
+    "Father's Name": "TAPAN KUMAR BEHERA",
+    "Mother's Name": "TILOTAMA BEHERA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-055",
+    "Father's Name": "PURNA CHANDRA PATRA",
+    "Mother's Name": "ANUSUYA PATRA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-056",
+    "Father's Name": "PURNA CHANDRA MALLICK",
+    "Mother's Name": "RASMITA MALLICK",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-057",
+    "Father's Name": "PRASANT PRADHAN",
+    "Mother's Name": "BEBINA PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-058",
+    "Father's Name": "SURESH BARAL",
+    "Mother's Name": "PRATIMA BARAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-059",
+    "Father's Name": "RAMACHANDRA PRADHAN",
+    "Mother's Name": "BASANTI PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-060",
+    "Father's Name": "SUKANTA BEHERA",
+    "Mother's Name": "RUNU BEHERA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-061",
+    "Father's Name": "CHANDAN NAYAK",
+    "Mother's Name": "MANJULATA NAYAK",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-062",
+    "Father's Name": "BRUNDABANA SINGH",
+    "Mother's Name": "RAJANI SINGH",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-063",
+    "Father's Name": "RAMAKANTA BEHERA",
+    "Mother's Name": "BISHNUPRIYA BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-064",
+    "Father's Name": "NITYANANDA PRADHAN",
+    "Mother's Name": "MAMATA PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-065",
+    "Father's Name": "DIBAKAR SETHI",
+    "Mother's Name": "MINATI SETHI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-066",
+    "Father's Name": "DILLIP KUMAR BISWAL",
+    "Mother's Name": "KUNILATA BISWAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-067",
+    "Father's Name": "SURENDRA SAHOO",
+    "Mother's Name": "RANJULATA SAHOO",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-068",
+    "Father's Name": "BIBHUTI BHUSAN PANI",
+    "Mother's Name": "CHINMAYEE PANI",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-069",
+    "Father's Name": "SARAT KUMAR BISWAL",
+    "Mother's Name": "KAMALINI BISWAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-071",
+    "Father's Name": "JITU BEHERA",
+    "Mother's Name": "ULAPI BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-072",
+    "Father's Name": "JALANDHAR SWAIN",
+    "Mother's Name": "SAROJINI SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-073",
+    "Father's Name": "SIBA MAHARI",
+    "Mother's Name": "MAMATA MAHARI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-074",
+    "Father's Name": "BASANTA DALAI",
+    "Mother's Name": "RINA DALAI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-075",
+    "Father's Name": "PRADEEP KUMAR BEHERA",
+    "Mother's Name": "SAUDAMINI BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-076",
+    "Father's Name": "ARAKSHIT PRADHAN",
+    "Mother's Name": "BABINA PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-077",
+    "Father's Name": "SRIKANTA MALLICK",
+    "Mother's Name": "MITALI MALLICK",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-078",
+    "Father's Name": "JITENDRA KUMAR MALLICK",
+    "Mother's Name": "SAROJINI MALLICK",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-079",
+    "Father's Name": "DEELIP KUMAR DAS",
+    "Mother's Name": "KABITA DAS",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-080",
+    "Father's Name": "SANTOSH BHOI",
+    "Mother's Name": "SULOCHANA BHOI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-081",
+    "Father's Name": "SANJAY BEHERA",
+    "Mother's Name": "GITANJALI BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-082",
+    "Father's Name": "PRABHAKAR GHADEI",
+    "Mother's Name": "SUJATA GHADEI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-083",
+    "Father's Name": "DINABANDHU SETHI",
+    "Mother's Name": "RENUBALA SETHI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-084",
+    "Father's Name": "NITYANANDA MOHAPATRA",
+    "Mother's Name": "PRAMILA MOHAPATRA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-085",
+    "Father's Name": "ALEKH BEHERA",
+    "Mother's Name": "BASANTI BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-086",
+    "Father's Name": "SURENDRANATH BEHERA",
+    "Mother's Name": "PRANATI BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-087",
+    "Father's Name": "MADHUSUDAN MUDULI",
+    "Mother's Name": "LAXMIPRIYA MUDULI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-088",
+    "Father's Name": "RAMESH CHANDRA PRADHAN",
+    "Mother's Name": "KALPANA PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-089",
+    "Father's Name": "NIRANJAN DAS",
+    "Mother's Name": "MAMI DAS",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-090",
+    "Father's Name": "SAHADEB BEHERA",
+    "Mother's Name": "PRAMILA BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-091",
+    "Father's Name": "BIJAY MALLICK",
+    "Mother's Name": "LAXMIPRIYA MALLICK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-092",
+    "Father's Name": "SANJAY KUMAR SWAIN",
+    "Mother's Name": "BASANTI SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-093",
+    "Father's Name": "MANAS PRADHAN",
+    "Mother's Name": "KABITA PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-094",
+    "Father's Name": "SANJEET KUMAR DAS",
+    "Mother's Name": "KABITA DAS",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-095",
+    "Father's Name": "LINGARAJ BHOI",
+    "Mother's Name": "LAXMIPRIYA BHOI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-096",
+    "Father's Name": "SANJAY BARIK",
+    "Mother's Name": "MAMATA BARIK",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-097",
+    "Father's Name": "SATYABHUSAN SWAIN",
+    "Mother's Name": "BANITA SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-098",
+    "Father's Name": "SHATRUGHNA BEHERA",
+    "Mother's Name": "BASANTI BEHERA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-099",
+    "Father's Name": "BIPIN MALLICK",
+    "Mother's Name": "BINODINI MALLICK",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-100",
+    "Father's Name": "GOBINDA CHANDRA BEHERA",
+    "Mother's Name": "ROJALIN BEHERA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-101",
+    "Father's Name": "AJIT KUMAR DUTTA",
+    "Mother's Name": "SUSHREE SANGITA DUTTA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-102",
+    "Father's Name": "DIGAMBAR PANDI",
+    "Mother's Name": "MANORAMA PANDI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-103",
+    "Father's Name": "MANAS KUMAR SAHOO",
+    "Mother's Name": "KAUSHALYA SAHOO",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-104",
+    "Father's Name": "RABINDRA ROUT",
+    "Mother's Name": "PRABHATI ROUT",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-105",
+    "Father's Name": "BIRANCHI NARAYAN MAHAPATRA",
+    "Mother's Name": "PARBATI MAHAPATRA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-106",
+    "Father's Name": "SATYAPRIYA SAHOO",
+    "Mother's Name": "PRATIMA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-107",
+    "Father's Name": "PRAVAKAR MUDULI",
+    "Mother's Name": "LAXMIPRIYA MUDULI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-108",
+    "Father's Name": "DEBRAJ GRAHACHARYA",
+    "Mother's Name": "CHARUBALA GRAHACHARYA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-109",
+    "Father's Name": "SANDEEP NAYAK",
+    "Mother's Name": "TAPASWINI NAYAK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-110",
+    "Father's Name": "GUNANIDHI BEHERA",
+    "Mother's Name": "SASMITA BEHERA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-111",
+    "Father's Name": "AKSHAYA KUMAR NAYAK",
+    "Mother's Name": "REENA NAYAK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-112",
+    "Father's Name": "KANHU CHARAN SAHOO",
+    "Mother's Name": "RANJULATA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-113",
+    "Father's Name": "SUBASH BARIK",
+    "Mother's Name": "MANJULATA BARIK",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-114",
+    "Father's Name": "SANJAYA SENAPATI",
+    "Mother's Name": "JYOTIRMAYEE SENAPATI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-115",
+    "Father's Name": "MAHENDRA BEHURA",
+    "Mother's Name": "SAROJINE BEHURA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-116",
+    "Father's Name": "SURENDRA PARIDA",
+    "Mother's Name": "SATYABHAMA PARIDA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-117",
+    "Father's Name": "ABHIMANYU SAHOO",
+    "Mother's Name": "GOURIBALA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-118",
+    "Father's Name": "PITABASH PATRA",
+    "Mother's Name": "MAMATA PATRA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-119",
+    "Father's Name": "DAITARI PARIDA",
+    "Mother's Name": "BASANTI PARIDA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-120",
+    "Father's Name": "KULAMANI DAS",
+    "Mother's Name": "BANITA DAS",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-121",
+    "Father's Name": "RAGHUNATH SAHOO",
+    "Mother's Name": "BINAPANI SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-122",
+    "Father's Name": "KANHU CHARAN BHOI",
+    "Mother's Name": "JHARANA BHOI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-124",
+    "Father's Name": "SAMBHUNATH SAHOO",
+    "Mother's Name": "URMILA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-125",
+    "Father's Name": "RAGHUNATH BARAL",
+    "Mother's Name": "JHUNULATA BARAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-126",
+    "Father's Name": "TAMAS ROUTRAY",
+    "Mother's Name": "SWARNAPRAVA ROUTRAY",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-127",
+    "Father's Name": "SURENDRA BEHERA",
+    "Mother's Name": "MAMINA BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-128",
+    "Father's Name": "BHIMASEN SAHU",
+    "Mother's Name": "NAYANA SAHU",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-129",
+    "Father's Name": "BHAGABAN SETHY",
+    "Mother's Name": "TILOTTAMA SETHY",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-130",
+    "Father's Name": "BASANTA KUMAR NAYAK",
+    "Mother's Name": "KUNILATA NAYAK",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-131",
+    "Father's Name": "KRUPASINDHU BEHERA",
+    "Mother's Name": "SABITRI PARIDA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-132",
+    "Father's Name": "SANTOSH BEHERA",
+    "Mother's Name": "MAMINA BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-133",
+    "Father's Name": "DURYODHAN NAYAK",
+    "Mother's Name": "BASANTI NAYAK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-134",
+    "Father's Name": "RAMESH CHANDRA ROUT",
+    "Mother's Name": "RINA ROUT",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-135",
+    "Father's Name": "PRASANTA KUMAR BHOLA",
+    "Mother's Name": "REENAMANI BHOLA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-136",
+    "Father's Name": "SRIDHAR SAHOO",
+    "Mother's Name": "MAMATA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-137",
+    "Father's Name": "SANJAY KUMAR BEHERA",
+    "Mother's Name": "SANTILATA BEHERA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-138",
+    "Father's Name": "PRAKASH CHANDRA BHOI",
+    "Mother's Name": "JHARANA DAS",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-139",
+    "Father's Name": "SARBESWAR BARAL",
+    "Mother's Name": "SAROJINI BARAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-140",
+    "Father's Name": "DEBARAJ PRADHAN",
+    "Mother's Name": "SABITA PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-141",
+    "Father's Name": "NIRANJAN SETHI",
+    "Mother's Name": "NIRU SETHI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-142",
+    "Father's Name": "BANAMALI SETHY",
+    "Mother's Name": "LAXMIPRIYA SETHY",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-143",
+    "Father's Name": "DUSASAN BARAL",
+    "Mother's Name": "GEETANJALI BARAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-144",
+    "Father's Name": "SABAR MALLICK",
+    "Mother's Name": "PRATIMA MALLICK",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-145",
+    "Father's Name": "KAILAS KANDI",
+    "Mother's Name": "KABERI KANDI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-146",
+    "Father's Name": "PRAFULLA SAMAL",
+    "Mother's Name": "SANJUKTA SAMAL",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-147",
+    "Father's Name": "NILAMANI SAHU",
+    "Mother's Name": "BIDYUT PRAVA SAHOO",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-148",
+    "Father's Name": "BABULI BEHERA",
+    "Mother's Name": "SUKANTI BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-149",
+    "Father's Name": "LATEGOBINDA CHANDRA BEHERA",
+    "Mother's Name": "MANORAMA BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-150",
+    "Father's Name": "NRUSINGHA SAHOO",
+    "Mother's Name": "PUSPANJALI SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-151",
+    "Father's Name": "SANJAYA KUMAR BHOI",
+    "Mother's Name": "MAMINA BHOI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-152",
+    "Father's Name": "PRAVAT SWAIN",
+    "Mother's Name": "TIKINA SWAIN",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-153",
+    "Father's Name": "BISWONATH KANDI",
+    "Mother's Name": "SADIR KANDI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-154",
+    "Father's Name": "RANJAN KUMAR SAHOO",
+    "Mother's Name": "LAXMIPRIYA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-155",
+    "Father's Name": "RAJKISHOR PRADHAN",
+    "Mother's Name": "BINAPANI PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-157",
+    "Father's Name": "KIRAN PRADHAN",
+    "Mother's Name": "GITANJALI PRADHAN",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-158",
+    "Father's Name": "SARBESWAR BEHERA",
+    "Mother's Name": "SANJUKTA BEHERA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-159",
+    "Father's Name": "SANJIB CHHOTRAY",
+    "Mother's Name": "SANDHYARANI CHHOTRAY",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-160",
+    "Father's Name": "RAMAKANTA SETHI",
+    "Mother's Name": "TIKINA SETHI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-161",
+    "Father's Name": "RAMESH CHANDRA SETHY",
+    "Mother's Name": "RENUBALA SETHY",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-162",
+    "Father's Name": "KANDURI SETHI",
+    "Mother's Name": "KUNI LATA SETHI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-163",
+    "Father's Name": "SANKARSAN OJHA",
+    "Mother's Name": "KUNI OJHA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-164",
+    "Father's Name": "DASARATHI DAS",
+    "Mother's Name": "RITANJALI DAS",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-165",
+    "Father's Name": "KANHU CHARAN BHOI",
+    "Mother's Name": "SUKANTI BHOI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-166",
+    "Father's Name": "SIVASANKAR SWAIN",
+    "Mother's Name": "BASANTI SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-167",
+    "Father's Name": "BHAGABATA SWAIN",
+    "Mother's Name": "CHARULATA SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-168",
+    "Father's Name": "DILLIP KUMAR PRADHAN",
+    "Mother's Name": "DEEPA PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-169",
+    "Father's Name": "SAHADEV MAHARANA",
+    "Mother's Name": "BINI MAHARANA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-171",
+    "Father's Name": "AKSHAYA KUMAR OJHA",
+    "Mother's Name": "JHILI OJHA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-172",
+    "Father's Name": "AJAY KUMAR DIXIT",
+    "Mother's Name": "SABITA DIXIT",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-173",
+    "Father's Name": "MAHENDRA KUMAR SAHOO",
+    "Mother's Name": "SANDHYARANI SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-174",
+    "Father's Name": "PURNACHANDRA SWAIN",
+    "Mother's Name": "PUSPANJALI SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-175",
+    "Father's Name": "PRAVAKAR SWAIN",
+    "Mother's Name": "MAMINA SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-176",
+    "Father's Name": "UMAKANT SAHOO",
+    "Mother's Name": "SULOCHANA SAHOO",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-178",
+    "Father's Name": "CHITRASEN PARIDA",
+    "Mother's Name": "KUNI PARIDA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-179",
+    "Father's Name": "SARBESWAR SWAIN",
+    "Mother's Name": "RANJANA SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-180",
+    "Father's Name": "HEMANTA KUMAR BEHERA",
+    "Mother's Name": "KABITA BEHERA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-181",
+    "Father's Name": "BIDYADHAR SETHI",
+    "Mother's Name": "MANJU SETHI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-182",
+    "Father's Name": "PRAMOD KUMAR PANDA",
+    "Mother's Name": "NIRUPAMA PANDA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-183",
+    "Father's Name": "KAMINA MALLICK",
+    "Mother's Name": "MAMATA MALLICK",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-184",
+    "Father's Name": "SARBESWAR NAYAK",
+    "Mother's Name": "SAKUNTALA NAYAK",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-185",
+    "Father's Name": "BISWAJIT BHOI",
+    "Mother's Name": "REENA BHOI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-186",
+    "Father's Name": "BIJAY KUMAR SAHOO",
+    "Mother's Name": "BINODINI SAHOO",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-187",
+    "Father's Name": "KABINDRA SETHI",
+    "Mother's Name": "PUJA SETHI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-188",
+    "Father's Name": "MANORANJAN MISHRA",
+    "Mother's Name": "LAXMIPRIYA MISHRA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-190",
+    "Father's Name": "ABHIMANYU BEHERA",
+    "Mother's Name": "SANGITA BAHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-191",
+    "Father's Name": "GOPAKRUSHNA JENA",
+    "Mother's Name": "SWARNAPRIYA JENA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-192",
+    "Father's Name": "RABINARAYAN BEHERA",
+    "Mother's Name": "KUNIMANI BEHERA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-193",
+    "Father's Name": "DILLIP KUMAR SWAIN",
+    "Mother's Name": "BHARATI SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-194",
+    "Father's Name": "NGENDRA JENA",
+    "Mother's Name": "KUNILATA JENA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-195",
+    "Father's Name": "DIBAKAR SWAIN",
+    "Mother's Name": "PRATIMA SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-196",
+    "Father's Name": "SANJAY SAHOO",
+    "Mother's Name": "SHAIRENDRI SAHOO",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-197",
+    "Father's Name": "LAXMIDHAR DAS",
+    "Mother's Name": "YASHODA DAS",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-198",
+    "Father's Name": "SUBRAT KUMAR DAS",
+    "Mother's Name": "SASMITA DAS",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-200",
+    "Father's Name": "BALARAM DAS",
+    "Mother's Name": "PRAVATI DAS",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-201",
+    "Father's Name": "MITU MOHARANA",
+    "Mother's Name": "SAROJINI MOHARANA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-202",
+    "Father's Name": "AREN MOHANTY",
+    "Mother's Name": "SNIGDHA MOHANTY",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-204",
+    "Father's Name": "BHIMASEN SAHOO",
+    "Mother's Name": "SASMITA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-207",
+    "Father's Name": "PURNACHANDRA SAHOO",
+    "Mother's Name": "SUMITRA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-208",
+    "Father's Name": "PRAMOD KUMAR MALLICK",
+    "Mother's Name": "TIKINA MALLICK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-209",
+    "Father's Name": "SUBAS BEHERA",
+    "Mother's Name": "JHUNAMANI BEHERA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-211",
+    "Father's Name": "KRUSHNACHANDRA PRUSTY",
+    "Mother's Name": "MANORAMA PRUSTY",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-212",
+    "Father's Name": "RAJAKISHOR SWAIN",
+    "Mother's Name": "SUKANTI SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-213",
+    "Father's Name": "BALABHADRA PRADHAN",
+    "Mother's Name": "KAMINI PRADHAN",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-215",
+    "Father's Name": "PANCHANAN MEKAP",
+    "Mother's Name": "RITANJALI MEKAP",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-216",
+    "Father's Name": "NIRANJAN PATRA",
+    "Mother's Name": "BABITA PATRA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-217",
+    "Father's Name": "BINOD BIHARI SHREECHANDAN MOHAPATRA",
+    "Mother's Name": "SUJATA PATAMAHADEI",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-218",
+    "Father's Name": "SURYAKANTA TRIPATHY",
+    "Mother's Name": "SASMITA TRIPATHY",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-219",
+    "Father's Name": "SARAT CHANDRA DETHI",
+    "Mother's Name": "SUKANTI DETHI",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-221",
+    "Father's Name": "CHITTARANJAN PALEI",
+    "Mother's Name": "BANAJINI PALEI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-222",
+    "Father's Name": "JADUMANI PRADHAN",
+    "Mother's Name": "MITARANI PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-223",
+    "Father's Name": "ARJUN PRUSTY",
+    "Mother's Name": "BANASMITA PRUSTY",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-224",
+    "Father's Name": "TUTUNA SWAIN",
+    "Mother's Name": "RANI SWAIN",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-225",
+    "Father's Name": "LELIN KUMAR ACHARYA",
+    "Mother's Name": "IPSITA ACHARYA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-226",
+    "Father's Name": "CHAKRADHAR SENAPATI",
+    "Mother's Name": "GITANJALI SENAPATI",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-227",
+    "Father's Name": "SANTANU KUMAR PRADHAN",
+    "Mother's Name": "KABITA PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-228",
+    "Father's Name": "BATAKISHOR ACHARYA",
+    "Mother's Name": "GITANJALI ACHARYA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-229",
+    "Father's Name": "SUKANT SWAIN",
+    "Mother's Name": "BARSHARANI SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-232",
+    "Father's Name": "KEDAR CHANDAR DAS",
+    "Mother's Name": "BASANTI DAS",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-233",
+    "Father's Name": "GOURAPRASAD PUJAREE",
+    "Mother's Name": "SABITA PUJAREE",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-234",
+    "Father's Name": "NETRANANDA PRUSTY",
+    "Mother's Name": "MAMATA PRUSTY",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-235",
+    "Father's Name": "PRAKASH KUMAR SAHOO",
+    "Mother's Name": "MANJULA PRABHA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-237",
+    "Father's Name": "BARIDISH SWAIN",
+    "Mother's Name": "PRAMITA SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-238",
+    "Father's Name": "PABITRA KUMAR SAHOO",
+    "Mother's Name": "GAYATRI SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-240",
+    "Father's Name": "JADUMANI BEHERA",
+    "Mother's Name": "MAMATA BEHERA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-241",
+    "Father's Name": "PRAFULLA SWAIN",
+    "Mother's Name": "RANJULATA SWAIN",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-242",
+    "Father's Name": "BANAMBAR DALAI",
+    "Mother's Name": "KUNI DALAI",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-244",
+    "Father's Name": "SATRUGHNA PANDA",
+    "Mother's Name": "MAMATA PANDA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-245",
+    "Father's Name": "AMULYA PRASAD MISHRA",
+    "Mother's Name": "PUSPANJALI MISHRA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-247",
+    "Father's Name": "GOKULA CHANDRA LOHAR",
+    "Mother's Name": "SUMITRA LOHAR",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-248",
+    "Father's Name": "GOUR SAKHARI",
+    "Mother's Name": "SARASWATI SAKHARI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-250",
+    "Father's Name": "PRASANNA KUMAR PRADHAN",
+    "Mother's Name": "REETANJALI PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-251",
+    "Father's Name": "BIJAYA KUMAR PRADHAN",
+    "Mother's Name": "DROUPADI PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-252",
+    "Father's Name": "RAJ KISHOR MALLICK",
+    "Mother's Name": "SASMITA MALLICK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-253",
+    "Father's Name": "SANTOSH KUMAR BEHERA",
+    "Mother's Name": "JANAKI BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-255",
+    "Father's Name": "BIMBADHAR PARIDA",
+    "Mother's Name": "RINA PARIDA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-257",
+    "Father's Name": "LOKMAN HAKIM",
+    "Mother's Name": "MAMTAJ BEGUM",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-258",
+    "Father's Name": "BASUDEV PARIDA",
+    "Mother's Name": "REBATI PARIDA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-260",
+    "Father's Name": "KALANDI PRADHAN",
+    "Mother's Name": "BINI PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-261",
+    "Father's Name": "DEBADUTTA PATTANAYAK",
+    "Mother's Name": "SANJUKTA PATTANAYAK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-262",
+    "Father's Name": "KRUSHNA CHANDRA SAHOO",
+    "Mother's Name": "PUSPALATA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-263",
+    "Father's Name": "PRADIPTA NAYAK",
+    "Mother's Name": "SWORNALATA NAYAK",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-264",
+    "Father's Name": "BIJAY KUMAR BARAL",
+    "Mother's Name": "SWARNALATA BARAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-265",
+    "Father's Name": "SANATANA PANDA",
+    "Mother's Name": "SNEHALATA PANDA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-267",
+    "Father's Name": "ANIL KUMAR MOHANTY",
+    "Mother's Name": "PUSPANJALI MOHANTY",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-269",
+    "Father's Name": "SUKANTA MOHANTY",
+    "Mother's Name": "KUNI MOHANTY",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-270",
+    "Father's Name": "SABAR BEHERA",
+    "Mother's Name": "SWAPNA BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-271",
+    "Father's Name": "PATITAPABAN PRADHAN",
+    "Mother's Name": "KIRANBALA PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-272",
+    "Father's Name": "DURYODHANA SWAIN",
+    "Mother's Name": "NIRUPAMA SWAIN",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-273",
+    "Father's Name": "NIRANJAN NAYAK",
+    "Mother's Name": "GITANJALI NAYAK",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-274",
+    "Father's Name": "BIBHUTI BHUSAN RATH",
+    "Mother's Name": "ANNAPURNA RATH",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-275",
+    "Father's Name": "PURNA CHANDRA SWAIN",
+    "Mother's Name": "AMITA SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-276",
+    "Father's Name": "SRIDHAR BHOI",
+    "Mother's Name": "SABITA BHOI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-277",
+    "Father's Name": "BHAJAMANA BEHERA",
+    "Mother's Name": "KUNI BEHERA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-278",
+    "Father's Name": "KALANDI BARAL",
+    "Mother's Name": "RUNI BARAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-279",
+    "Father's Name": "LINGARAJ BARIK",
+    "Mother's Name": "MAMATA BARIK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-280",
+    "Father's Name": "PRAKASH KUMAR MISHRA",
+    "Mother's Name": "LAXMIPRIYA MISHRA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-281",
+    "Father's Name": "SARAT CHANDRA BARIK",
+    "Mother's Name": "SOUDAMINI BARIK",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-282",
+    "Father's Name": "PRASANTA KUMAR DASH",
+    "Mother's Name": "PRAVASINI DASH",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-283",
+    "Father's Name": "HULLAS PATRA",
+    "Mother's Name": "LAXMIPRIYA PATRA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-284",
+    "Father's Name": "SUDARSAN NAYAK",
+    "Mother's Name": "MAMATA NAYAK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-286",
+    "Father's Name": "BUDHADEB PATRA",
+    "Mother's Name": "SUKANTI PATRA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-287",
+    "Father's Name": "SAMARENDRA BEHERA",
+    "Mother's Name": "SARASWATI BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-288",
+    "Father's Name": "GANESH MALLICK",
+    "Mother's Name": "SUMITRA MALLICK",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-290",
+    "Father's Name": "UPENDRA KUMAR MISHRA",
+    "Mother's Name": "SUNITA MISHRA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-291",
+    "Father's Name": "SUSANTA KUMAR BEHERA",
+    "Mother's Name": "JAYANTI BEHERA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-292",
+    "Father's Name": "SATYABAN NAYAK",
+    "Mother's Name": "ANJALI NAYAK",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-293",
+    "Father's Name": "SANTOSH KUMAR ROUTRAY",
+    "Mother's Name": "JHUNARANI ROUTRAY",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-295",
+    "Father's Name": "BHAGIRATHI BISWAL",
+    "Mother's Name": "JOSHNA RANI BISWAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-296",
+    "Father's Name": "PRAFULLA PRADHAN",
+    "Mother's Name": "MINARANI PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-297",
+    "Father's Name": "KEDAR MALLIK",
+    "Mother's Name": "GEETA MALLIK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-298",
+    "Father's Name": "GANDHARB BEHERA",
+    "Mother's Name": "BILASH BEHERA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-299",
+    "Father's Name": "SARBESWAR BEHERA",
+    "Mother's Name": "SANDHYARANI BEHERA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-300",
+    "Father's Name": "JABAR SAHA",
+    "Mother's Name": "REHEMATUN BIBI",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-301",
+    "Father's Name": "BASANTA KUMAR MOHAPATRA",
+    "Mother's Name": "SAROJINEE MOHAPATRA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-302",
+    "Father's Name": "BASUDEV KUNDA",
+    "Mother's Name": "SAROJINI KUNDA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-303",
+    "Father's Name": "BANAMBAR CHHATOI",
+    "Mother's Name": "SANJUKTA CHHATOI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-304",
+    "Father's Name": "SUKANTA MALLIK",
+    "Mother's Name": "SABITA MALLIK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-305",
+    "Father's Name": "AKSHAYA PRADHAN",
+    "Mother's Name": "MAMATA PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-306",
+    "Father's Name": "RAJENDRA PADHI",
+    "Mother's Name": "DEBASMITA PADHI",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-307",
+    "Father's Name": "BIDYADHAR BHOI",
+    "Mother's Name": "MAMATA BHOI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-308",
+    "Father's Name": "RABINARAYAN MOHAPATRA",
+    "Mother's Name": "CHINMAYEE MOHAPATRA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-309",
+    "Father's Name": "LAXMAN ROUT",
+    "Mother's Name": "GEETANJALI ROUT",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-310",
+    "Father's Name": "SUKANTA CHHOTARAY",
+    "Mother's Name": "ANU CHHOTARAY",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-311",
+    "Father's Name": "GHANASHYAM PRADHAN",
+    "Mother's Name": "SANJUKTA PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-312",
+    "Father's Name": "PRAKASH CHANDRA BISWAL",
+    "Mother's Name": "SASMITA BISWAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-313",
+    "Father's Name": "PRADIP KUMAR BEHERA",
+    "Mother's Name": "TULASI BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-314",
+    "Father's Name": "SUBASH CHANDRA BHARATI",
+    "Mother's Name": "DIPTIMAYEE BHARATI",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-315",
+    "Father's Name": "ALEKH BEHERA",
+    "Mother's Name": "LILI BEHERA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-316",
+    "Father's Name": "MANAS RANJAN DWIBEDY",
+    "Mother's Name": "ANNAPURNA DWIBEDY",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-319",
+    "Father's Name": "BISHNU CHARAN BARAL",
+    "Mother's Name": "ANJALI BARAL",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-320",
+    "Father's Name": "JYOTIRAJ ROUT",
+    "Mother's Name": "DALI ROUT",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-322",
+    "Father's Name": "PRAVAKAR JENA",
+    "Mother's Name": "SABITRI JENA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-323",
+    "Father's Name": "SURENDRA MALLICK",
+    "Mother's Name": "SUBHASMITA MALLICK",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-324",
+    "Father's Name": "ISWARBANDHU DAS",
+    "Mother's Name": "SUSAMA NAYAK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-327",
+    "Father's Name": "PRASANTA KUMAR NANDA",
+    "Mother's Name": "NIRUPAMA NANDA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-328",
+    "Father's Name": "KRUSHNA CHANDRA JENA",
+    "Mother's Name": "SABITA JENA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-329",
+    "Father's Name": "GANESH TRIPATHY",
+    "Mother's Name": "SUSAMA TRIPATHY",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-330",
+    "Father's Name": "SARAT DASH",
+    "Mother's Name": "KABITA MANJARI DASH",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-331",
+    "Father's Name": "ABHIMANYU BEHERA",
+    "Mother's Name": "ANUSAYA BEHERA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-332",
+    "Father's Name": "BRAJAKISHORE PARIDA",
+    "Mother's Name": "PUSPANJALI PARIDA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-333",
+    "Father's Name": "SUDARSANA KANDI",
+    "Mother's Name": "SAUDAMINI KANDI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-334",
+    "Father's Name": "ANTARYAMI KHUNTIA",
+    "Mother's Name": "MITA KHUNTIA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-335",
+    "Father's Name": "SHARATA KUMAR DAS",
+    "Mother's Name": "SUBHASMITA DAS",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-336",
+    "Father's Name": "SUKANTA JENA",
+    "Mother's Name": "LAXMIPRIYA JENA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-337",
+    "Father's Name": "ROHITA NAYAK",
+    "Mother's Name": "JHARANA NAYAK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-338",
+    "Father's Name": "PRAMOD KUMAR SAHOO",
+    "Mother's Name": "KUNTALA KUMARI SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-339",
+    "Father's Name": "RANJAN KUMAR JENA",
+    "Mother's Name": "BINATI JENA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-340",
+    "Father's Name": "PRAVAKAR SWAIN",
+    "Mother's Name": "ANITA SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-341",
+    "Father's Name": "RAMESH CHANDRA SAHOO",
+    "Mother's Name": "BHANUMATI SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-342",
+    "Father's Name": "RAMACHANDRA SAHOO",
+    "Mother's Name": "SITANJALI SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-344",
+    "Father's Name": "GIRIDHARI BEHERA",
+    "Mother's Name": "RENUBALA BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-345",
+    "Father's Name": "BISESWAR SAHOO",
+    "Mother's Name": "SANTILATA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-346",
+    "Father's Name": "DAITARI BEHERA",
+    "Mother's Name": "SURAMA BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-347",
+    "Father's Name": "NABAGHANA KHATOI",
+    "Mother's Name": "SURAMA KHATOI",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-348",
+    "Father's Name": "JAGABANDHU BEHERA",
+    "Mother's Name": "BASANTI BEHERA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-349",
+    "Father's Name": "BASANTA KUMAR SAHOO",
+    "Mother's Name": "JHUNAMANI SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-350",
+    "Father's Name": "AJAYA KUMAR SAHOO",
+    "Mother's Name": "PANKAJINI SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-351",
+    "Father's Name": "DINABANDHU ROUT",
+    "Mother's Name": "KABITA ROUT",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-352",
+    "Father's Name": "HEMANTA BALIA",
+    "Mother's Name": "MITALI BALIA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-353",
+    "Father's Name": "TAPAN BHOI",
+    "Mother's Name": "SUKANTI BHOI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-354",
+    "Father's Name": "KESHAB CHANDRA MAJHI",
+    "Mother's Name": "SAROJINI MAJHI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-355",
+    "Father's Name": "RAMAKANTA DASH",
+    "Mother's Name": "SAILABALA DASH",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-357",
+    "Father's Name": "PRASANTA PARIJA",
+    "Mother's Name": "SANDHYARANI PARIJA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-358",
+    "Father's Name": "BHARAT SENAPATI",
+    "Mother's Name": "SWORNAPRAVA SENAPATI",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-359",
+    "Father's Name": "BIKASH PARIDA",
+    "Mother's Name": "CHANDRABATI PARIDA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-360",
+    "Father's Name": "KAPILA SENAPATI",
+    "Mother's Name": "SASMITA SENAPATI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-361",
+    "Father's Name": "LAXMI NARAYAN MOHAPATRA",
+    "Mother's Name": "SANGHAMITRA MOHAPATRA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-362",
+    "Father's Name": "BIBEKANANDA BARIK",
+    "Mother's Name": "TAPASWINI BARIK",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-363",
+    "Father's Name": "TOFAN KUMAR PADHIARI",
+    "Mother's Name": "LAXMIPRIYA PADHIARI",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-364",
+    "Father's Name": "SANJAY KUMAR PARIDA",
+    "Mother's Name": "PRAVATI PARIDA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-365",
+    "Father's Name": "PABITRA MOHAN SENAPATI",
+    "Mother's Name": "KABITA SENAPATI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-366",
+    "Father's Name": "SK SAMSER",
+    "Mother's Name": "NILAM BIBI",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-367",
+    "Father's Name": "PRAMOD SWAIN",
+    "Mother's Name": "ARATI SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-368",
+    "Father's Name": "NARENDRA BEHERA",
+    "Mother's Name": "JAMUNA BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-369",
+    "Father's Name": "RATNAKAR SETHI",
+    "Mother's Name": "SATYABHAMA SETHI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-370",
+    "Father's Name": "DHUSASAN MAHARANA",
+    "Mother's Name": "MANJU MAHARANA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-371",
+    "Father's Name": "NALINIKANTA MOHANTY",
+    "Mother's Name": "SWAGATIKA NAYAK",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-372",
+    "Father's Name": "PRASANTA CHINARA",
+    "Mother's Name": "GITANJALI CHINARA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-373",
+    "Father's Name": "BHARAT PRADHAN",
+    "Mother's Name": "MAMATA PRADHAN",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-374",
+    "Father's Name": "RAMESH CHANDRA DAS",
+    "Mother's Name": "SANDHYARANI DAS",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-376",
+    "Father's Name": "DEBARAJ BHOI",
+    "Mother's Name": "PUSPALATA BHOI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-377",
+    "Father's Name": "PRAFULLA PRADHAN",
+    "Mother's Name": "BINAPANI PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-378",
+    "Father's Name": "DEBENDRA SAHOO",
+    "Mother's Name": "PRATIMA SAHOO",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-379",
+    "Father's Name": "SAHADEBA PADHIARI",
+    "Mother's Name": "KALPANA PADHIARI",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-380",
+    "Father's Name": "PRAKASH KUMAR KHATOI",
+    "Mother's Name": "PRAMILA KHATOI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-381",
+    "Father's Name": "NABIN BHOI",
+    "Mother's Name": "RANJUKTA BHOI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-382",
+    "Father's Name": "SUBASH CHANDRA MOHARANA",
+    "Mother's Name": "PRAVASINI MOHARANA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-383",
+    "Father's Name": "MANOJ MALLICK",
+    "Mother's Name": "SUCHITRA MALLICK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-385",
+    "Father's Name": "PRAMOD KUMAR JENA",
+    "Mother's Name": "MINATI JENA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-386",
+    "Father's Name": "SARAT DAS",
+    "Mother's Name": "NAMITA DAS",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-387",
+    "Father's Name": "KAILASH PRADHAN",
+    "Mother's Name": "SASMITA PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-388",
+    "Father's Name": "MINAKETAN RAY",
+    "Mother's Name": "SUMITRA DAS",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-389",
+    "Father's Name": "PRADEEPTA ROUT",
+    "Mother's Name": "LILI ROUT",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-390",
+    "Father's Name": "PURNA CHANDRA BHOI",
+    "Mother's Name": "KAMINI BHOI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-391",
+    "Father's Name": "RABINDRA NATH BASTIA",
+    "Mother's Name": "KABITA BASTIA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-392",
+    "Father's Name": "KARNA BEHERA",
+    "Mother's Name": "RADHA BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-393",
+    "Father's Name": "CHITARANJAN PRADHAN",
+    "Mother's Name": "SABITA PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-394",
+    "Father's Name": "PRATAP CHANDRA PARIDA",
+    "Mother's Name": "SUMITRA PARIDA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-395",
+    "Father's Name": "NIKUNJA MAJHI",
+    "Mother's Name": "ROJALIN MAJHI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-396",
+    "Father's Name": "NARAYAN ROUT",
+    "Mother's Name": "BARSHARANI ROUT",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-397",
+    "Father's Name": "NARENDRA ROUT",
+    "Mother's Name": "ANUSAYA ROUT",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-398",
+    "Father's Name": "INDRAMANI BEHERA",
+    "Mother's Name": "MAMATA BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-399",
+    "Father's Name": "CHAKRADHAR BARIK",
+    "Mother's Name": "SATYABHAMA BARIK",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-400",
+    "Father's Name": "PADMA CHARAN PANDA",
+    "Mother's Name": "SABITARANI DIXIT",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-401",
+    "Father's Name": "JITUN BEHERA",
+    "Mother's Name": "SASMITA BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-402",
+    "Father's Name": "NARENDRA JENA",
+    "Mother's Name": "JYOTIRMAYEE JENA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-404",
+    "Father's Name": "SRIDHARA ROUT",
+    "Mother's Name": "NISHAMANI ROUT",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-405",
+    "Father's Name": "PRAMOD PRADHAN",
+    "Mother's Name": "KADAMBINI PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-406",
+    "Father's Name": "PABITRA ROUT",
+    "Mother's Name": "BANITA ROUT",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-407",
+    "Father's Name": "SUDARSAN PRADHAN",
+    "Mother's Name": "ANNAPURNA PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-408",
+    "Father's Name": "PURNA CHANDRA BEHERA",
+    "Mother's Name": "LATE JALI BEHERA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-409",
+    "Father's Name": "SANJAYA KUMAR NAYAK",
+    "Mother's Name": "SAKUNTALA NAYAK",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-411",
+    "Father's Name": "KAILASH CHANDRA SWAIN",
+    "Mother's Name": "MANORAMA SWAIN",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-412",
+    "Father's Name": "BANAMBER BEHERA",
+    "Mother's Name": "MANASI BEHERA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-413",
+    "Father's Name": "PRASANT KUMAR RAY",
+    "Mother's Name": "RINA RAY",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-414",
+    "Father's Name": "JAYANTA KUMAR MOHAPATRA",
+    "Mother's Name": "PADMABATI MOHAPATRA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-415",
+    "Father's Name": "TRILOCHAN PATRA",
+    "Mother's Name": "RINA PATRA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-416",
+    "Father's Name": "ANANTA CHANDRA ALUK",
+    "Mother's Name": "SABITA ALUK",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-417",
+    "Father's Name": "NARENDRA SAHOO",
+    "Mother's Name": "DAMAYANTI SAHOO",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BA25-418",
+    "Father's Name": "KISHORE MALLICK",
+    "Mother's Name": "REENARANI MALLICK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-419",
+    "Father's Name": "SOMANATH DALAI",
+    "Mother's Name": "MAMATA DALAI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-420",
+    "Father's Name": "PRAKASH KUMAR BARAL",
+    "Mother's Name": "LAXMIPRIYA BARAL",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-421",
+    "Father's Name": "BIPIN KUMAR DAS",
+    "Mother's Name": "RASMITA DAS",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BA25-422",
+    "Father's Name": "SUBASH BHOI",
+    "Mother's Name": "MINAKSHI BHOI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BA25-423",
+    "Father's Name": "BASUDEV BEHERA",
+    "Mother's Name": "SWARNALATA BEHERA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-424",
+    "Father's Name": "TOFAN BHARATI",
+    "Mother's Name": "MANORAMA BHARATI",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BA25-425",
+    "Father's Name": "SUKANTA BEHERA",
+    "Mother's Name": "SUJATA BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-002",
+    "Father's Name": "SANTOSH KUMAR DASH",
+    "Mother's Name": "JHARANA DASH",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-003",
+    "Father's Name": "MADHUSUDAN MAHAPATRA",
+    "Mother's Name": "MAMATA PANDA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-004",
+    "Father's Name": "NARAYAN DASH",
+    "Mother's Name": "MANASPINI DASH",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-005",
+    "Father's Name": "BIRENDRA NATH",
+    "Mother's Name": "SASMITA NATH",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-006",
+    "Father's Name": "SANTOSH SETHY",
+    "Mother's Name": "MANORAMA SETHY",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-007",
+    "Father's Name": "ANTARJYAMI BEHERA",
+    "Mother's Name": "PARBATI BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-008",
+    "Father's Name": "AMULYA KUMAR CHHATOI",
+    "Mother's Name": "SUDESHNA CHHATOI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-009",
+    "Father's Name": "JUBARAJ SASAMAL",
+    "Mother's Name": "LAXMIPRIYA SASAMAL",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-010",
+    "Father's Name": "BRUNDABAN MOHANTY",
+    "Mother's Name": "GOURI MOHANTY",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-011",
+    "Father's Name": "SIBAPRASAD SETHI",
+    "Mother's Name": "CHARULATA SETHI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-012",
+    "Father's Name": "PARAMANANDA SWAIN",
+    "Mother's Name": "MANASI SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-013",
+    "Father's Name": "PRABHATA SWAIN",
+    "Mother's Name": "PRATIMA SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-014",
+    "Father's Name": "PRAKASH CHANDRA PANDA",
+    "Mother's Name": "SWARNALATA PANDA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-015",
+    "Father's Name": "SARAT PARIDA",
+    "Mother's Name": "GITANJALI PARIDA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-016",
+    "Father's Name": "BIJAY KUMAR MUDULI",
+    "Mother's Name": "MANDAKINI MUDULI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-017",
+    "Father's Name": "ASHOK MURUNI",
+    "Mother's Name": "KAMALA MURUNI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-018",
+    "Father's Name": "SARAT CHANDRA DAS",
+    "Mother's Name": "SANJUKTA DAS",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-019",
+    "Father's Name": "SAMIR KUMAR PRADHAN",
+    "Mother's Name": "MADHUSMITA MAJHI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-020",
+    "Father's Name": "SARAT KUMAR BHOI",
+    "Mother's Name": "SABITA BHOI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-021",
+    "Father's Name": "DEEPAK KUMAR MOHANTY",
+    "Mother's Name": "SAROJINI MOHATY",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-022",
+    "Father's Name": "PABITRA MOHAPATRA",
+    "Mother's Name": "NIRMALA MOHAPATRA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-023",
+    "Father's Name": "KALUCHARAN PRADHAN",
+    "Mother's Name": "SASMITA PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-024",
+    "Father's Name": "AJAY PRADHAN",
+    "Mother's Name": "MANASI PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-026",
+    "Father's Name": "LINGARAJ NAYAK",
+    "Mother's Name": "SWAGATIKA NAYAK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-027",
+    "Father's Name": "PRADIPTA KUMAR BEHERA",
+    "Mother's Name": "JHARANA BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-028",
+    "Father's Name": "BINOD BIHARI ROUT",
+    "Mother's Name": "SUDDHANSUBALA BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-029",
+    "Father's Name": "MD NISHAR ALLI",
+    "Mother's Name": "ANUARI BEGUM",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-030",
+    "Father's Name": "MAYADHAR NAYAK",
+    "Mother's Name": "PRABHATI NAYAK",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-031",
+    "Father's Name": "DILLIP KUMAR KANDI",
+    "Mother's Name": "BANITA ROUT",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-032",
+    "Father's Name": "SUBASH CHANDRA PRADHAN",
+    "Mother's Name": "NAYANA PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-033",
+    "Father's Name": "RAJKISHOR DASH",
+    "Mother's Name": "AMBIKA DASH",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-034",
+    "Father's Name": "AJAY MOHANTY",
+    "Mother's Name": "LILIBALA BISWAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-035",
+    "Father's Name": "KABURAM BARAL",
+    "Mother's Name": "LILY BARAL",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-036",
+    "Father's Name": "RABINDRA SENAPATI",
+    "Mother's Name": "MANORAMA SENAPATI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-037",
+    "Father's Name": "PRAKASH CHANDRA BISWAL",
+    "Mother's Name": "ASHALATA BISWAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-038",
+    "Father's Name": "BAURIBANDHU SETHY",
+    "Mother's Name": "SABITA SETHY",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-039",
+    "Father's Name": "SARAT KUMAR PARIDA",
+    "Mother's Name": "LATIKA PARAIDA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-040",
+    "Father's Name": "KAMPANI PARIDA",
+    "Mother's Name": "SASMITA PARIDA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-041",
+    "Father's Name": "RAJKISHOR DAS",
+    "Mother's Name": "LAXMIPRIYA DAS",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-042",
+    "Father's Name": "JUDHISTHIRA BISWAL",
+    "Mother's Name": "MINATI BISWAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-043",
+    "Father's Name": "DIPTIRANJAN MAHANTA",
+    "Mother's Name": "PANKAJINI MAHANTA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-044",
+    "Father's Name": "HARISH CHANDRA DALAI",
+    "Mother's Name": "URBASI DALAI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-045",
+    "Father's Name": "SURYAKANTA DAS",
+    "Mother's Name": "REKHA DAS",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-046",
+    "Father's Name": "KALU CHARAN BHOI",
+    "Mother's Name": "JHARANA BHOI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-047",
+    "Father's Name": "DHURBA CHARAN ROUT",
+    "Mother's Name": "PRIYADARSINI ROUT",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-048",
+    "Father's Name": "SUDHIR NAYAK",
+    "Mother's Name": "SOUDAMINI NAYAK",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-049",
+    "Father's Name": "LAXMIDHAR BHOI",
+    "Mother's Name": "BHAGYALAXMI BHOI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-050",
+    "Father's Name": "MAHENDRA KUMAR BEHERA",
+    "Mother's Name": "JYOTSNARANI BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-051",
+    "Father's Name": "PRADYUMNA KUMAR BHOI",
+    "Mother's Name": "PRAVASINI DEI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-052",
+    "Father's Name": "KAILASH CHANDRA BHOI",
+    "Mother's Name": "JAYANTI BHOI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-053",
+    "Father's Name": "NRUSHINGH CHARAN MAHAPATRA",
+    "Mother's Name": "TANUSHREE MAHAPATRA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-054",
+    "Father's Name": "SANJAY KUMAR MOHAPATRA",
+    "Mother's Name": "LALITA MANJARI MOHAPATRA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-055",
+    "Father's Name": "SURESH KUMAR PRADHAN",
+    "Mother's Name": "DIPTIBALA PRADHAN",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-056",
+    "Father's Name": "PITABAS KHILLA",
+    "Mother's Name": "BATI KHILLA",
+    "Gender": "Male",
+    "Category": "ST"
+  },
+  {
+    "Roll No": "BS(P)25-057",
+    "Father's Name": "BANAMBAR BISWAL",
+    "Mother's Name": "NAMITA BISWAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-058",
+    "Father's Name": "NIRANJAN SAHOO",
+    "Mother's Name": "KUSUM SAHOO",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-059",
+    "Father's Name": "AKSHAYA KANDI",
+    "Mother's Name": "SULOCHANA KANDI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-060",
+    "Father's Name": "DASARATHI MOHARANA",
+    "Mother's Name": "TIKINA MOHARANA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-061",
+    "Father's Name": "MANOJ KUMAR JENA",
+    "Mother's Name": "ANUSAYA JENA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-062",
+    "Father's Name": "NIRANJAN PARIDA",
+    "Mother's Name": "KABITA PARIDA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-063",
+    "Father's Name": "KAILASH MALLICK",
+    "Mother's Name": "BIJAYALAXMI MALLICK",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-064",
+    "Father's Name": "PRAKASH KUMAR SAHOO",
+    "Mother's Name": "SABITA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-065",
+    "Father's Name": "BIPIN BIHARI SAHOO",
+    "Mother's Name": "RITA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-067",
+    "Father's Name": "DURYODHAN BEHERA",
+    "Mother's Name": "RITANJALI BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-068",
+    "Father's Name": "DURGACHARAN SWAIN",
+    "Mother's Name": "MANORAMA SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-069",
+    "Father's Name": "NARENDRA NAYAK",
+    "Mother's Name": "LATA NAYAK",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-070",
+    "Father's Name": "LAXMIDHAR SAHOO",
+    "Mother's Name": "SUJATA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-071",
+    "Father's Name": "ABHAYA KUMAR SAHOO",
+    "Mother's Name": "PRATIMA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-072",
+    "Father's Name": "PRAMODA KUMAR KANDI",
+    "Mother's Name": "TIKINA KANDI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-073",
+    "Father's Name": "GAJENDRA BEHERA",
+    "Mother's Name": "CHARULATA BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-074",
+    "Father's Name": "SK. GAYAS MAHAMMAD",
+    "Mother's Name": "SALMA BIBI",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-075",
+    "Father's Name": "SANJAYA KUMAR SAMAL",
+    "Mother's Name": "RAJASHREE SAMAL",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-076",
+    "Father's Name": "ARAKSHITA BHOI",
+    "Mother's Name": "GOURI BHOI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-077",
+    "Father's Name": "DHUSASANA BARAL",
+    "Mother's Name": "MANASI BARAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-079",
+    "Father's Name": "BAIDHARA MOHARANA",
+    "Mother's Name": "SANDHYARANI MOHARANA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-080",
+    "Father's Name": "SANJAY BEHERA",
+    "Mother's Name": "JHILI BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-082",
+    "Father's Name": "BIJAYA MALIK",
+    "Mother's Name": "JAYANTI MALIK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-083",
+    "Father's Name": "KHIROD KUMAR DASH",
+    "Mother's Name": "LAXMIPRIYA DASH",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-084",
+    "Father's Name": "AMULYA KUMAR MALIK",
+    "Mother's Name": "BIDULATA MALIK",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-085",
+    "Father's Name": "SUKANTA KUMAR GAJENDRA",
+    "Mother's Name": "SASMITA DALAI",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-086",
+    "Father's Name": "MADHUSUDAN SAHOO",
+    "Mother's Name": "PRATIMA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-087",
+    "Father's Name": "BASUDEV SETHY",
+    "Mother's Name": "KSHANAMAYEE SETHY",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-089",
+    "Father's Name": "MANOJ SETHY",
+    "Mother's Name": "REENA SETHY",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-090",
+    "Father's Name": "MAHESWAR SETHY",
+    "Mother's Name": "SASMITA SETHY",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-091",
+    "Father's Name": "ULLASHA KUMAR PRADHAN",
+    "Mother's Name": "MANJULATA PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-092",
+    "Father's Name": "CHHETA BEHERA",
+    "Mother's Name": "MAMATA BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-093",
+    "Father's Name": "INDRAJIT SWAIN",
+    "Mother's Name": "SAILABALA SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-094",
+    "Father's Name": "PRAKASH CHANDRA BEHERA",
+    "Mother's Name": "SUNITA BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-095",
+    "Father's Name": "KARNA KUMAR PALEI",
+    "Mother's Name": "SWAPNA PALEI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-096",
+    "Father's Name": "KAILASH CHANDRA MOHAPATRA",
+    "Mother's Name": "GITANJALI MOHAPATRA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-097",
+    "Father's Name": "CHANDRAMANI SAHOO",
+    "Mother's Name": "RITANJALI SAHOO",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-098",
+    "Father's Name": "KAILASH CHANDRA PRADHAN",
+    "Mother's Name": "KABITA PRADHAN",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-099",
+    "Father's Name": "DURYODHAN SAHOO",
+    "Mother's Name": "SARASWATI SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-100",
+    "Father's Name": "PRAKASH CHANDRA BEHURA",
+    "Mother's Name": "MANORAMA BEHURA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-101",
+    "Father's Name": "SATYARANJAN MOHANTY",
+    "Mother's Name": "SUCHITRA MOHANTY",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-102",
+    "Father's Name": "SUKANTA PRADHAN",
+    "Mother's Name": "RANJULATA PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-103",
+    "Father's Name": "MADHUSUDAN MANIK",
+    "Mother's Name": "SASMITA MANIK",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-104",
+    "Father's Name": "SANKAR DAS",
+    "Mother's Name": "KALPANA DAS",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-105",
+    "Father's Name": "JAYAKRUSHNA SAHOO",
+    "Mother's Name": "LILIMA SAHOO",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-106",
+    "Father's Name": "SANJAYA KUMAR SWAIN",
+    "Mother's Name": "MAMINA SWAIN",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-107",
+    "Father's Name": "MAHENDRA KUMAR NATH",
+    "Mother's Name": "SAKUNTALA NATH",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-108",
+    "Father's Name": "BAPUJI NAYAK",
+    "Mother's Name": "RINKI NAYAK",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-109",
+    "Father's Name": "PRADEEP KUMAR BARIK",
+    "Mother's Name": "RASMITA BARIK",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-110",
+    "Father's Name": "PRADIPTA KUMAR BASTIA",
+    "Mother's Name": "MEGHAMALA BASTIA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-112",
+    "Father's Name": "KAPILAS BEHERA",
+    "Mother's Name": "TUNIMANI BEHERA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-113",
+    "Father's Name": "RANJAN KUMAR SAHOO",
+    "Mother's Name": "MINAKHI SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-114",
+    "Father's Name": "SANJAYA KUMAR PARIDA",
+    "Mother's Name": "NIRUPAMA PARIDA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-115",
+    "Father's Name": "SANTOSH SATAPATHY",
+    "Mother's Name": "BIJAYALAXMI SATAPATHY",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-116",
+    "Father's Name": "PRAKASH CHANDRA JENA",
+    "Mother's Name": "SOBHARANI JENA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-117",
+    "Father's Name": "MAHESWAR MOHANTY",
+    "Mother's Name": "SARMISTHA MOHANTY",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-119",
+    "Father's Name": "BHASKAR PANDA",
+    "Mother's Name": "TILOTTAMA PANDA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-120",
+    "Father's Name": "SK.KADAR",
+    "Mother's Name": "FATMA BIBI",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-121",
+    "Father's Name": "RABINDRA PRADHAN",
+    "Mother's Name": "SUBHASHREE PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-122",
+    "Father's Name": "NISHIKANTA PATRA",
+    "Mother's Name": "SARADAMANI PATRA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-123",
+    "Father's Name": "DILLIP RANJAN SUBUDHI",
+    "Mother's Name": "SABITA PATRA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-124",
+    "Father's Name": "PURNA CHANDRA PRADHAN",
+    "Mother's Name": "KAUSHALYA PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-125",
+    "Father's Name": "KULAMANI NAYAK",
+    "Mother's Name": "LAXMIPRIYA NAYAK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-126",
+    "Father's Name": "SARAT PARIDA",
+    "Mother's Name": "JYOTSNA PARIDA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-127",
+    "Father's Name": "PRAVATA KUMAR PALEI",
+    "Mother's Name": "YAMUNA PALEI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-128",
+    "Father's Name": "PRATAP KUMAR SAHOO",
+    "Mother's Name": "KABITA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-130",
+    "Father's Name": "KUPEN MOHANTA",
+    "Mother's Name": "RANJITA MOHANTA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-131",
+    "Father's Name": "SARAT KUMAR NAYAK",
+    "Mother's Name": "SWORNAPRAVA DEI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-133",
+    "Father's Name": "PRADYUMNA SWAIN",
+    "Mother's Name": "PRAMILA SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-134",
+    "Father's Name": "KAMADEV SETHI",
+    "Mother's Name": "SAILABALA SETHI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-135",
+    "Father's Name": "PRAMOD KUMAR POLAI",
+    "Mother's Name": "LAHARI MALA BISWAL",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-136",
+    "Father's Name": "SAROJ KUMAR SETHI",
+    "Mother's Name": "PRATIMA SETHI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-137",
+    "Father's Name": "DIPAK RANJAN PANDA",
+    "Mother's Name": "PUSPANJALI DASH",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-138",
+    "Father's Name": "DAITARY BARIK",
+    "Mother's Name": "SUCHITRA BARIK",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-139",
+    "Father's Name": "LAXMIDHAR BEHERA",
+    "Mother's Name": "NIRUPAMA BEHERA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-140",
+    "Father's Name": "ASKHYA KUMAR MUDULI",
+    "Mother's Name": "LOBHARANI MUDULI",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-141",
+    "Father's Name": "BIRANCHI NARAYAN PATTANAYAK",
+    "Mother's Name": "PARBATI PATTANAYAK",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-142",
+    "Father's Name": "BIJAYA KUMAR KHUNTIA",
+    "Mother's Name": "NIBEDITA SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-143",
+    "Father's Name": "BIRANCHI NARAYAN PATTANAYAK",
+    "Mother's Name": "PARBATI PATTANAYAK",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-144",
+    "Father's Name": "BASANTA SWAIN",
+    "Mother's Name": "MANJULATA SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-145",
+    "Father's Name": "SANATAN PALEI",
+    "Mother's Name": "ANJANA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-148",
+    "Father's Name": "KANHUCHARAN SWAIN",
+    "Mother's Name": "JAYANTI SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-149",
+    "Father's Name": "MANGULI MURUDI",
+    "Mother's Name": "MANORAMA MURUDI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-151",
+    "Father's Name": "ARABINDA KUMAR PATRA",
+    "Mother's Name": "PUSPA MANJARI PATRA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-152",
+    "Father's Name": "SANJAY KUMAR MOHAPATRA",
+    "Mother's Name": "LALITA MANJARI MOHAPATRA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-156",
+    "Father's Name": "PADMANABHA ROUTRAY",
+    "Mother's Name": "KABITA ROUTRAY",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-158",
+    "Father's Name": "HARIHAR SASMAL",
+    "Mother's Name": "SANTILATA SASMAL",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-159",
+    "Father's Name": "PRAFULLA MOHAPATRA",
+    "Mother's Name": "BINODINI MOHAPATRA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-160",
+    "Father's Name": "TITAN KUMAR SAHOO",
+    "Mother's Name": "PUSPITA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-163",
+    "Father's Name": "SISIR KUMAR ROUT",
+    "Mother's Name": "SANKUTALA ROUT",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-164",
+    "Father's Name": "SANTOSH KUMAR SAHOO",
+    "Mother's Name": "KALPANA SAHOO",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-167",
+    "Father's Name": "BIJAYA KUMAR DASH",
+    "Mother's Name": "SUBHASMITA DASH",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-168",
+    "Father's Name": "BABULI PRADHAN",
+    "Mother's Name": "ANJANA PRADHAN",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-169",
+    "Father's Name": "PURNA CHANDRA MAHARANA",
+    "Mother's Name": "PRAVATI MAHARANA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-170",
+    "Father's Name": "BIPRACHARAN SASMAL",
+    "Mother's Name": "MAMATA SASMAL",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-171",
+    "Father's Name": "BISWONATH BEHERA",
+    "Mother's Name": "MANORAMA BEHERA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-172",
+    "Father's Name": "PRASANTA RANJAN SAHOO",
+    "Mother's Name": "KHULANA SAHOO",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-173",
+    "Father's Name": "ASHOK KUMAR BARAL",
+    "Mother's Name": "MAMATA BARAL",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-174",
+    "Father's Name": "SANJAY BEHERA",
+    "Mother's Name": "PAKINA BEHERA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-175",
+    "Father's Name": "MAHADEV SAHOO",
+    "Mother's Name": "MANDAKINI SAHOO",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-176",
+    "Father's Name": "BASUDEB SAHOO",
+    "Mother's Name": "BINODINI SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-178",
+    "Father's Name": "BISHNU PRASAD SATAPATHY",
+    "Mother's Name": "SMITANJALI SATAPATHY",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-179",
+    "Father's Name": "SAIFUL ISLAM KHAN",
+    "Mother's Name": "TAMANNA PARMIN",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-180",
+    "Father's Name": "NIRANJAN PARIDA",
+    "Mother's Name": "JHARANA PARIDA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-181",
+    "Father's Name": "BISWANATH BEHERA",
+    "Mother's Name": "KABITA BEHERA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-182",
+    "Father's Name": "SARBESWAR SAHOO",
+    "Mother's Name": "PANKAJINI SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-183",
+    "Father's Name": "RAMESH SAHOO",
+    "Mother's Name": "LAXMI PRIYA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-184",
+    "Father's Name": "BIPRASEN NAYAK",
+    "Mother's Name": "SABITRI NAYAK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-187",
+    "Father's Name": "NIRANJAN PRADHAN",
+    "Mother's Name": "BANITA PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-188",
+    "Father's Name": "SAROJ KUMAR JENA",
+    "Mother's Name": "KABITA PATRA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-189",
+    "Father's Name": "BAIKUNTHA NATH PALAURI",
+    "Mother's Name": "SIMARANI PALAURI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-190",
+    "Father's Name": "JITENDRA KUMAR MAHAPATRA",
+    "Mother's Name": "BHAGYASHREE MAHAPATRA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-191",
+    "Father's Name": "TRILOCHAN PRADHAN",
+    "Mother's Name": "PRIYASI PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-194",
+    "Father's Name": "SARAT KUMAR PARRANAIK",
+    "Mother's Name": "KALPANA PATTANAIK",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-195",
+    "Father's Name": "AMARESWAR SAHOO",
+    "Mother's Name": "PUSPALATA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-196",
+    "Father's Name": "SUBASH CHANDRA SAHOO",
+    "Mother's Name": "SHANTILATA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-198",
+    "Father's Name": "GAGAN GHORAN",
+    "Mother's Name": "RASMITA GHORAN",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-199",
+    "Father's Name": "PRASHANTA NAYAK",
+    "Mother's Name": "MOHINI NAYAK",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-200",
+    "Father's Name": "AMULYA KUMAR MOHANTY",
+    "Mother's Name": "JHOTSHNARANI MOHANTY",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-201",
+    "Father's Name": "BASANTA MAHARI",
+    "Mother's Name": "SUCHITRA MAHARI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-202",
+    "Father's Name": "GOPINATH NAYAK",
+    "Mother's Name": "KUMUDINI NAYAK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-206",
+    "Father's Name": "BISWANATH BISWAL",
+    "Mother's Name": "ASIMA BISWAL",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-208",
+    "Father's Name": "NIRANJAN BARAL",
+    "Mother's Name": "SWAPNARANI DEI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-209",
+    "Father's Name": "BIJAY ROUT",
+    "Mother's Name": "KALPANA ROUT",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-210",
+    "Father's Name": "UPENDRA SAHOO",
+    "Mother's Name": "RUNUBALA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-211",
+    "Father's Name": "PRASANTA KUMAR PRADHAN",
+    "Mother's Name": "MAMATA PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-212",
+    "Father's Name": "PRAFULLA NAYAK",
+    "Mother's Name": "BINATI NAYAK",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-213",
+    "Father's Name": "LAXMINARAYAN SENAPATI",
+    "Mother's Name": "BABITA SENAPATI",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-214",
+    "Father's Name": "SUDHAKAR SAHOO",
+    "Mother's Name": "BICHITRA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-215",
+    "Father's Name": "JHUMARA BEHERA",
+    "Mother's Name": "NILU BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-216",
+    "Father's Name": "UMESH KUMAR KHUNTIA",
+    "Mother's Name": "RASMITA KHUNTIA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-218",
+    "Father's Name": "DAMBARUDHAR PATRA",
+    "Mother's Name": "MINATI PATRA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-220",
+    "Father's Name": "SACHIDANANDA RATH",
+    "Mother's Name": "KAMENI RATH",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-221",
+    "Father's Name": "SACHITRA NANDA BEHERA",
+    "Mother's Name": "SABITA BEHERA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-222",
+    "Father's Name": "SUDAM MOHARANA",
+    "Mother's Name": "GITANJALI MOHARANA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-223",
+    "Father's Name": "MAHENDRA PRADHAN",
+    "Mother's Name": "NIRUPAMA SWAIN",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-224",
+    "Father's Name": "SUKANTA KUMAR SAHOO",
+    "Mother's Name": "GITANJALI SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-226",
+    "Father's Name": "ADHIKARI BEHERA",
+    "Mother's Name": "KRISHNA KUMARI SENAPATI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-227",
+    "Father's Name": "PURNA CHANDRA NAYAK",
+    "Mother's Name": "TILOTTAMA NAYAK",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-228",
+    "Father's Name": "SARBESWAR BEHERA",
+    "Mother's Name": "SARMISTHA DALAI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-229",
+    "Father's Name": "SANJAYA JENA",
+    "Mother's Name": "ANKITA JENA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-230",
+    "Father's Name": "RATNAKAR DASH",
+    "Mother's Name": "SUNITA DASH",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-231",
+    "Father's Name": "NABAKISHORE BAL",
+    "Mother's Name": "BHARATI BAL",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-232",
+    "Father's Name": "ASHOK BARAL",
+    "Mother's Name": "SUMITRA BARAL",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-233",
+    "Father's Name": "UMESH CHANDRA BEHERA",
+    "Mother's Name": "ABANTI BEHERA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-234",
+    "Father's Name": "SUKANTA KUMAR BEHERA",
+    "Mother's Name": "KALPANA KUMARI SAHU",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-237",
+    "Father's Name": "MANONAYAN RATH",
+    "Mother's Name": "RASMITA RATH",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-238",
+    "Father's Name": "MANOJ KUMAR BEHERA",
+    "Mother's Name": "JYOTSNARANI BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-246",
+    "Father's Name": "NIMAI CHARAN BEHERA",
+    "Mother's Name": "GITANJALI BEHERA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-247",
+    "Father's Name": "LATE CHITARANJAN PARIDA",
+    "Mother's Name": "ANNAPURNA PARIDA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-248",
+    "Father's Name": "SUDHIR MOHARANA",
+    "Mother's Name": "BISHNUPRIYA MOHARANA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-250",
+    "Father's Name": "SUDARSHAN SETHY",
+    "Mother's Name": "JUBULI SETHY",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-251",
+    "Father's Name": "PRAFULLA CHANDRA NAYAK",
+    "Mother's Name": "GAYATRI MOHAPATRA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-252",
+    "Father's Name": "BISWARANJAN BISWAL",
+    "Mother's Name": "SURYAKANTI BISWAL",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-253",
+    "Father's Name": "DINABANDHU MOHARANA",
+    "Mother's Name": "GOLAP MOHARANA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-254",
+    "Father's Name": "DHANESWAR MAHARANA",
+    "Mother's Name": "PRAVATI MAHARANA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-255",
+    "Father's Name": "LAXMIDHAR SAHOO",
+    "Mother's Name": "ANUSUYA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-257",
+    "Father's Name": "AKSHAYA KUMAR PAITAL",
+    "Mother's Name": "PRATIMA PAITAL",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-258",
+    "Father's Name": "RAMESH CHANDRA DALEI",
+    "Mother's Name": "JYOTSNARANI DALEI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-259",
+    "Father's Name": "MRUTYUNJAY PRADHAN",
+    "Mother's Name": "JHARANA PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-260",
+    "Father's Name": "RAM CHANDRA DASH",
+    "Mother's Name": "SASMITA DASH",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-261",
+    "Father's Name": "BIKASH CHANDRA BARAL",
+    "Mother's Name": "SANJUKTA BARAL",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-262",
+    "Father's Name": "BICHITRANANDA BISWAL",
+    "Mother's Name": "JAYANTI BISWAL",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-263",
+    "Father's Name": "PRATAP KUMAR JENA",
+    "Mother's Name": "SANGEETA JENA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-265",
+    "Father's Name": "SANTOSH KUMAR PARIDA",
+    "Mother's Name": "SUMITRA PARIDA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-266",
+    "Father's Name": "RASHMI RANJAN NYAK",
+    "Mother's Name": "ANIMA PRIYAMBADA NAYAK",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-267",
+    "Father's Name": "PRATYUSH KUMAR PATRA",
+    "Mother's Name": "SMRUTI DAS",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-268",
+    "Father's Name": "SHANKARSHAN DALAI",
+    "Mother's Name": "TILOTTAMA DALAI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-270",
+    "Father's Name": "ANTARYAMI DAS",
+    "Mother's Name": "MANORAMA DAS",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-271",
+    "Father's Name": "MANOJ BISWAL",
+    "Mother's Name": "PRAVATI BISWAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-274",
+    "Father's Name": "PRATAP CHANDRA PANDA",
+    "Mother's Name": "PUSPANJALI PANDA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-275",
+    "Father's Name": "RANJIT SETH",
+    "Mother's Name": "BASANTI SETH",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-276",
+    "Father's Name": "PRASANTA PARIDA",
+    "Mother's Name": "SARASWATI PARIDA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-277",
+    "Father's Name": "HRUDANANDA JENA",
+    "Mother's Name": "SASMITA JENA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-278",
+    "Father's Name": "LAXMIDHAR PANDA",
+    "Mother's Name": "RASMITA PANDA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-279",
+    "Father's Name": "BADAL DAS",
+    "Mother's Name": "BISHNUPRIYA DAS",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-280",
+    "Father's Name": "BHAGABAN SAHOO",
+    "Mother's Name": "JAYASHREE SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-281",
+    "Father's Name": "GIRIDHARI BHARATI",
+    "Mother's Name": "SOUDAMINI BHARATI",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-282",
+    "Father's Name": "GAGAN BIHARI SAHOO",
+    "Mother's Name": "SUMITRA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-283",
+    "Father's Name": "JUGAL KISHORE CHHATOI",
+    "Mother's Name": "JHARANA CHHATOI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-284",
+    "Father's Name": "ARUP KUMAR DAS",
+    "Mother's Name": "DAMAYANTI DAS",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-285",
+    "Father's Name": "PRAVAT KUMAR NANDA",
+    "Mother's Name": "ROJALINI NANDA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-286",
+    "Father's Name": "SRIKANTA PAIKARAY",
+    "Mother's Name": "BABITA PAIKARAY",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-288",
+    "Father's Name": "TUKUNA SAHOO",
+    "Mother's Name": "GEETANJALI SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-289",
+    "Father's Name": "PRAKASH CHANDRA SAHOO",
+    "Mother's Name": "SANGHAMITRA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-291",
+    "Father's Name": "BANAMBAR JENA",
+    "Mother's Name": "PUSPALATA JENA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-292",
+    "Father's Name": "JHUMARA BEHERA",
+    "Mother's Name": "NILU BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-293",
+    "Father's Name": "DURYODHAN SAHOO",
+    "Mother's Name": "RUNU SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-294",
+    "Father's Name": "HARIHARA MOHARANA",
+    "Mother's Name": "ANUPAMA MOHARANA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-295",
+    "Father's Name": "ARUN KUMAR MAHANTA",
+    "Mother's Name": "NAMITA MAHANTA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-296",
+    "Father's Name": "MIR AHEMMAD ALLI",
+    "Mother's Name": "PARWEEN SULTANA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-297",
+    "Father's Name": "PADMACHARAN MAJHI",
+    "Mother's Name": "MANJULATA MAJHI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-298",
+    "Father's Name": "MAHENDRA KUMAR SAMANTARAY",
+    "Mother's Name": "BINAPANI SAMANTARAY",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-300",
+    "Father's Name": "KANHU CHARAN MALLICK",
+    "Mother's Name": "JAYANTI MALLICK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-301",
+    "Father's Name": "PRASANT KUMAR NAYAK",
+    "Mother's Name": "MANINI NAYAK",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-302",
+    "Father's Name": "GADADHAR BISWAL",
+    "Mother's Name": "SULOCHANA BISWAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-303",
+    "Father's Name": "ABHIMANYU PRADHAN",
+    "Mother's Name": "BARSARANI PRADHAN",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-304",
+    "Father's Name": "JADUMANI SAHOO",
+    "Mother's Name": "LAXMIPRIYA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-305",
+    "Father's Name": "SURENDRA SAHOO",
+    "Mother's Name": "BHARATI SAHOO",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-306",
+    "Father's Name": "BHABANI SANKAR SARANGI",
+    "Mother's Name": "GEETANJALI SARANGI",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-307",
+    "Father's Name": "KAILASH BEHERA",
+    "Mother's Name": "AHALYA BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-308",
+    "Father's Name": "PRADIP PRADHAN",
+    "Mother's Name": "JYOSHNARANI PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-309",
+    "Father's Name": "SANGRAM KESHARI BARAL",
+    "Mother's Name": "SABITA BARAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-310",
+    "Father's Name": "BIJAY KUMAR JENA",
+    "Mother's Name": "NAMITA JENA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-311",
+    "Father's Name": "ALOK KUMAR SWAIN",
+    "Mother's Name": "RINA SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-312",
+    "Father's Name": "NAGENDRA KUMAR BARIK",
+    "Mother's Name": "RINARANI BARIK",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-313",
+    "Father's Name": "ABHIMANYU BEHERA",
+    "Mother's Name": "ANUPAMA BEHERA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-314",
+    "Father's Name": "ASHOK KUMAR MALLICK",
+    "Mother's Name": "JAYANTI MALLICK",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-315",
+    "Father's Name": "NILAMANI KHUNTIA",
+    "Mother's Name": "SUJATA KHUNTIA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-316",
+    "Father's Name": "RABINDRA KUMAR ROUT",
+    "Mother's Name": "MANORAMA ROUT",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-317",
+    "Father's Name": "PRAMOD KUMAR SWAIN",
+    "Mother's Name": "GURUBARI BEHERA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-318",
+    "Father's Name": "GANGADHAR SWAIN",
+    "Mother's Name": "REKHARANI PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-319",
+    "Father's Name": "SUKANTA BARAL",
+    "Mother's Name": "SUNITA BARAL",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-320",
+    "Father's Name": "KALANDI CHARAN KHUNTIA",
+    "Mother's Name": "ROJALINI ROUT",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-321",
+    "Father's Name": "PRAKASH KUMAR SAHOO",
+    "Mother's Name": "RALIPRIYA SAHOO",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-322",
+    "Father's Name": "GOBINDA MAHARANA",
+    "Mother's Name": "JYOTSNARANI OJHA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-323",
+    "Father's Name": "ANAM JENA",
+    "Mother's Name": "SAROJINI JENA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-324",
+    "Father's Name": "SANJAYA KUMAR SAHOO",
+    "Mother's Name": "SASMITA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-325",
+    "Father's Name": "SK.MAJID",
+    "Mother's Name": "ABIDA KHATUN",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-326",
+    "Father's Name": "SUNIL KUMAR DAS",
+    "Mother's Name": "KABITA MANJARI DAS",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-327",
+    "Father's Name": "UPENDRA BHOI",
+    "Mother's Name": "LIPINA BHOI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-329",
+    "Father's Name": "RANJAN KUMAR SAHOO",
+    "Mother's Name": "SULOCHANA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-331",
+    "Father's Name": "DILLIP KUMAR BEHERA",
+    "Mother's Name": "PRAVATI BEHERA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-332",
+    "Father's Name": "BHASKAR MUDULI",
+    "Mother's Name": "PRABINA MUDULI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-333",
+    "Father's Name": "PURNA CHANDRA SENAPATI",
+    "Mother's Name": "PRAVATI SENAPATI",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-334",
+    "Father's Name": "SURYA NARAYAN NAYAK",
+    "Mother's Name": "SASMITA NAYAK",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-335",
+    "Father's Name": "BICHITRA NANDA ROUT",
+    "Mother's Name": "GITANJALI ROUT",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-336",
+    "Father's Name": "BIRANCHI NARAYAN PATI",
+    "Mother's Name": "SABITA TRIPATHY",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-337",
+    "Father's Name": "GANDHARBA BARIK",
+    "Mother's Name": "SUKANTI BARIK",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-338",
+    "Father's Name": "NABAGHAN SWAIN",
+    "Mother's Name": "GITANJALI SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-339",
+    "Father's Name": "AMARESWAR BARAL",
+    "Mother's Name": "SUBHALAXMI BARAL",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-340",
+    "Father's Name": "SUDARSAN SWAIN",
+    "Mother's Name": "SUMITRA SWAIN",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-341",
+    "Father's Name": "BABUNA NAYAK",
+    "Mother's Name": "SANJUKTA NAYAK",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-342",
+    "Father's Name": "DILLIP KUMAR SAHOO",
+    "Mother's Name": "SARASWATI SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-343",
+    "Father's Name": "PURNACHANDRA PRADHAN",
+    "Mother's Name": "SAUDAMINI PRADHAN",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-344",
+    "Father's Name": "BIKRAM KHUNTIA",
+    "Mother's Name": "SARMISTHA KHUNTIA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-345",
+    "Father's Name": "ASARAF ALI KHAN",
+    "Mother's Name": "TAHIRA ALI KHAN",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-347",
+    "Father's Name": "BABULI SHA",
+    "Mother's Name": "SANJIDA BIBI",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-348",
+    "Father's Name": "SUBASH CHANDRA SWAIN",
+    "Mother's Name": "PRANATI SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-349",
+    "Father's Name": "KHADALA TARAI",
+    "Mother's Name": "ANITA TARAI",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-350",
+    "Father's Name": "PURNA CHANDRA MURUDI",
+    "Mother's Name": "ROJALIN MURUDI",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-351",
+    "Father's Name": "MIR AHEMMAD ALLI",
+    "Mother's Name": "PARWEEN SULTANA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-352",
+    "Father's Name": "GANESH BISWAL",
+    "Mother's Name": "ANASUYA PRADHAN",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-353",
+    "Father's Name": "HAREKRUSHN SAHOO",
+    "Mother's Name": "RAJASHREE SAHOO",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-354",
+    "Father's Name": "PURANDAR PRADHAN",
+    "Mother's Name": "KALPANA PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-355",
+    "Father's Name": "SANJIB KUMAR SWAIN",
+    "Mother's Name": "NALINIPRAVA SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-356",
+    "Father's Name": "PRAVAKAR DAS",
+    "Mother's Name": "TUNAMANI DAS",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-357",
+    "Father's Name": "RABINDRA NANDI",
+    "Mother's Name": "SANJUKTA NANDI",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-358",
+    "Father's Name": "BHABANI SANKAR RATH",
+    "Mother's Name": "SANJUKTA RATH",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-359",
+    "Father's Name": "BABANA GOCHHAYAT",
+    "Mother's Name": "JHARANA GOCHHAYAT",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(P)25-360",
+    "Father's Name": "PRAFULA SAHOO",
+    "Mother's Name": "KAUSALYA SAHOO",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-361",
+    "Father's Name": "KEDAR ROUT",
+    "Mother's Name": "SASMITA ROUT",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-362",
+    "Father's Name": "BASANTA KUMAR PRADHAN",
+    "Mother's Name": "AMBIKA NAYAK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-363",
+    "Father's Name": "BIPINBIHARI BARIK",
+    "Mother's Name": "NIRUPAMA BARIK",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-364",
+    "Father's Name": "SEKH MATIULLA",
+    "Mother's Name": "MUSIRAN BEGUM",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(P)25-365",
+    "Father's Name": "PRATAP CHANDRA SWAIN",
+    "Mother's Name": "ANUSAYA SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-366",
+    "Father's Name": "AMULYA BEHERA",
+    "Mother's Name": "KUNI BEHERA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-367",
+    "Father's Name": "ABHIMANYU DAS",
+    "Mother's Name": "GITANJALI DAS",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(P)25-368",
+    "Father's Name": "BISWAMBER SWAIN",
+    "Mother's Name": "SATYABHAMA SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(P)25-369",
+    "Father's Name": "TRINATH SWAIN",
+    "Mother's Name": "RINAMANI SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-002",
+    "Father's Name": "KRUSHNA CHANDRA SAHOO",
+    "Mother's Name": "MAMATA SAHOO",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-003",
+    "Father's Name": "SUBASH CHANDRA BEHERA",
+    "Mother's Name": "MILALATA BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BC25-004",
+    "Father's Name": "HARIHAR PRADHAN",
+    "Mother's Name": "SUNITA PRADHAN",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-005",
+    "Father's Name": "PRAKASH KUMAR RATH",
+    "Mother's Name": "LABANGA RATH",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-006",
+    "Father's Name": "RABI NARAYAN DAS",
+    "Mother's Name": "PRIYATAMA DAS",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-007",
+    "Father's Name": "RUTURAJ SWAIN",
+    "Mother's Name": "SANJUKTA SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-008",
+    "Father's Name": "SEKH MUKTAR",
+    "Mother's Name": "SAHIN BEGUM",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-009",
+    "Father's Name": "JANME JAYA PRADHAN",
+    "Mother's Name": "MAMATA PRADHAN",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-010",
+    "Father's Name": "CHITTARANJAN MISHRA",
+    "Mother's Name": "ANNAPURNA MISHRA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-011",
+    "Father's Name": "GOPAL DAS",
+    "Mother's Name": "LAXMI DAS",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-012",
+    "Father's Name": "NARAHARI BEHERA",
+    "Mother's Name": "URMILA BEHERA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-013",
+    "Father's Name": "ANTARYAMI MUDULI",
+    "Mother's Name": "BEBINA MUDULI",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-014",
+    "Father's Name": "RATNAKAR MOHARANA",
+    "Mother's Name": "SASMITA MOHARANA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-015",
+    "Father's Name": "SIBA NAYAK",
+    "Mother's Name": "JHILI NAYAK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BC25-016",
+    "Father's Name": "HIMANSHU SEKHAR RAUTRAY",
+    "Mother's Name": "JAYANTI RAUTRAY",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-017",
+    "Father's Name": "BHAGYADHAR PRADHAN",
+    "Mother's Name": "SASMITA PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-018",
+    "Father's Name": "BADAL KANDI",
+    "Mother's Name": "MANORAMA KANDI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BC25-019",
+    "Father's Name": "DURYODHAN PRADHAN",
+    "Mother's Name": "SASMITA PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-020",
+    "Father's Name": "RATNAKAR MALLICK",
+    "Mother's Name": "NAMITA MALLICK",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BC25-021",
+    "Father's Name": "TIKUNATH CHHATOI",
+    "Mother's Name": "NIRUPAMA CHHATOI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-022",
+    "Father's Name": "AKSHAYA KUMAR MALLICK",
+    "Mother's Name": "URMILA MALLICK",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-023",
+    "Father's Name": "SANJAYA BEHERA",
+    "Mother's Name": "LAXMIPRIYA BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BC25-024",
+    "Father's Name": "DIBAKAR DAS",
+    "Mother's Name": "USHARANI DAS",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BC25-025",
+    "Father's Name": "PRATAP SWAIN",
+    "Mother's Name": "RANU SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-026",
+    "Father's Name": "LITU CHARAN LENKA",
+    "Mother's Name": "SWARNA PRAVA LENKA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-027",
+    "Father's Name": "JITENDRA SAHOO",
+    "Mother's Name": "SUKANTI SAHOO",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-028",
+    "Father's Name": "PRASHANT KUMAR SAHOO",
+    "Mother's Name": "MAMINA SAHOO",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-029",
+    "Father's Name": "PRADIPTA KUMAR PANI",
+    "Mother's Name": "NARMADA PANI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-030",
+    "Father's Name": "MANAGOBINDA DASH",
+    "Mother's Name": "PRIYAMBADA DASH",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-031",
+    "Father's Name": "PRAHALLAD SETHI",
+    "Mother's Name": "SUBASINI SETHI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BC25-032",
+    "Father's Name": "GANGADHAR SAHOO",
+    "Mother's Name": "SASMITA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-033",
+    "Father's Name": "AJAY KUMAR SWAIN",
+    "Mother's Name": "ANUPAMA SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-034",
+    "Father's Name": "CHAITANYA PATRA",
+    "Mother's Name": "SUMITRA PATRA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-035",
+    "Father's Name": "SUKANTA MANGARAJ",
+    "Mother's Name": "NIRUPAMA MANGARAJ",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-036",
+    "Father's Name": "DILLP SAHOO",
+    "Mother's Name": "RINA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-037",
+    "Father's Name": "DILLIP KUMAR SAHOO",
+    "Mother's Name": "JHUNU SAHOO",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-038",
+    "Father's Name": "SURYA NARAYAN MISHRA",
+    "Mother's Name": "BIKIN MISHRA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-039",
+    "Father's Name": "KAILASH CHANDRA SAHOO",
+    "Mother's Name": "KABITA SAHOO",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-040",
+    "Father's Name": "SUBASH CHANDRA PRADHAN",
+    "Mother's Name": "RANJULATA PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-042",
+    "Father's Name": "JITISH NAYAK",
+    "Mother's Name": "BINATI NAYAK",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-043",
+    "Father's Name": "ANTARYAMI JENA",
+    "Mother's Name": "MOHINI JENA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-044",
+    "Father's Name": "AJAYA KUMAR SAHOO",
+    "Mother's Name": "MANORAMA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-045",
+    "Father's Name": "PRAKASH PRADHAN",
+    "Mother's Name": "RITANJALI PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-046",
+    "Father's Name": "BAURIBANDHU PRADHAN",
+    "Mother's Name": "MILI PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-047",
+    "Father's Name": "GAGAN PRADHAN",
+    "Mother's Name": "PRAMILA PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-048",
+    "Father's Name": "KAILASH CHANDRA SWAIN",
+    "Mother's Name": "LATA SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-049",
+    "Father's Name": "NIRANJAN PRADHAN",
+    "Mother's Name": "ANUPAMA PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-050",
+    "Father's Name": "PABITRA MUDULI",
+    "Mother's Name": "TUNI MUDULI",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-051",
+    "Father's Name": "ARINDAM GOSWAMI",
+    "Mother's Name": "JAYANTI GOSWAMI",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-052",
+    "Father's Name": "AJAYA KUMAR RANSINGH",
+    "Mother's Name": "MADHUSMITA RANSINGH",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-053",
+    "Father's Name": "SRINIBAS DASH",
+    "Mother's Name": "LAXMIPRIYA DASH",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-054",
+    "Father's Name": "BHIMSEN SAHOO",
+    "Mother's Name": "ANITA SAHOO",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-055",
+    "Father's Name": "MANOJ KUMAR BISWAL",
+    "Mother's Name": "NALINIPRABHA BISWAL",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-056",
+    "Father's Name": "MAKUNDA PANDA",
+    "Mother's Name": "GITANJALI PANDA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-057",
+    "Father's Name": "PANNAGA NARAYAN BISWAL",
+    "Mother's Name": "BASANTI BISWAL",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-058",
+    "Father's Name": "CHAKRADHAR PRUSTY",
+    "Mother's Name": "SHAILABHAMA PRUSTY",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-059",
+    "Father's Name": "PRAKASH CHANDRA SAHOO",
+    "Mother's Name": "RINA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-060",
+    "Father's Name": "PREMANANDA DAS",
+    "Mother's Name": "SAILABALA DAS",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-061",
+    "Father's Name": "AKSHAYA KUMAR SABUT",
+    "Mother's Name": "JYOTSHNARANI SABUT",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-062",
+    "Father's Name": "PRAMOD KUMAR SAMANTARA",
+    "Mother's Name": "PUSPANJALI SAMANTARA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-063",
+    "Father's Name": "AKSHAYA PRUSTY",
+    "Mother's Name": "SWARNALATA PRUSRTY",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-064",
+    "Father's Name": "SAMSER ALLI KHAN",
+    "Mother's Name": "SAMSANA BIBI",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-065",
+    "Father's Name": "SEKH SABIR",
+    "Mother's Name": "MAMINA BIBI",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-066",
+    "Father's Name": "SUSANTA MOHANTY",
+    "Mother's Name": "ANNAPURNA MOHANTY",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-067",
+    "Father's Name": "RABI NARAYAN NAYAK",
+    "Mother's Name": "RASHMITA NAYAK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BC25-068",
+    "Father's Name": "KAILAS CHANDRA MALLICK",
+    "Mother's Name": "SUDHANSUBALA MALLICK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BC25-070",
+    "Father's Name": "PRAKASH MALLICK",
+    "Mother's Name": "ANJANA MALLICK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BC25-071",
+    "Father's Name": "SURESH CHANDRA SETHI",
+    "Mother's Name": "TULASI RANI SETHI",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BC25-072",
+    "Father's Name": "PRAKASH CHANDRA SWAIN",
+    "Mother's Name": "KABITA SWAIN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-073",
+    "Father's Name": "BABULI BEHERA",
+    "Mother's Name": "JHUNA BEHERA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-074",
+    "Father's Name": "KARTTIK JENA",
+    "Mother's Name": "LAXMIPRIYA JENA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-075",
+    "Father's Name": "BIJAYA KUMAR MOHANTY",
+    "Mother's Name": "LAXMIPRIYA MOHANTY",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-076",
+    "Father's Name": "SUKANTA NAYAK",
+    "Mother's Name": "SUMITRA NAYAK",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-077",
+    "Father's Name": "ANNUWAR KHAN",
+    "Mother's Name": "KHAIRUN BIBI",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-078",
+    "Father's Name": "PRAKASH SENAPATI",
+    "Mother's Name": "SABITA SENAPATI",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-079",
+    "Father's Name": "DAMODAR SAHOO",
+    "Mother's Name": "SANJUKTA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-080",
+    "Father's Name": "HATA KISHOR NAYAK",
+    "Mother's Name": "SASMITA NAYAK",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-081",
+    "Father's Name": "PRASANNA KUMAR NAYAK",
+    "Mother's Name": "JHARANA NAYAK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-083",
+    "Father's Name": "MD. ABDUL MANAN",
+    "Mother's Name": "SAIRUN BIBI",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-086",
+    "Father's Name": "NIRANJAN MOHAPATRA",
+    "Mother's Name": "GEETANJALI MOHAPATRA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-087",
+    "Father's Name": "BANSHIDHAR SAHOO",
+    "Mother's Name": "SULOCHANA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-088",
+    "Father's Name": "LAXMIDHAR MOHANTA",
+    "Mother's Name": "SAUBHAGYA LAXMI MOHANTA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-089",
+    "Father's Name": "RAMAKANTA PANDI",
+    "Mother's Name": "LAXMIPRIYA PANDI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-090",
+    "Father's Name": "ISWAR CHANDRA SAHOO",
+    "Mother's Name": "SOUDAMINI SAHOO",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-091",
+    "Father's Name": "BIDYADHAR MOHANTY",
+    "Mother's Name": "RAJANI RANI MOHANTY",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-093",
+    "Father's Name": "BIBHUTI BHUSAN DAS",
+    "Mother's Name": "KALPANA DAS",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-095",
+    "Father's Name": "UGRASENA PADHI",
+    "Mother's Name": "SANJUKTA PADHI",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-098",
+    "Father's Name": "ASHOK KUMAR PARIDA",
+    "Mother's Name": "RASMIREKHA PARIDA",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-099",
+    "Father's Name": "SUDARSAN BEHERA",
+    "Mother's Name": "SARITA MOHAPATRA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BC25-101",
+    "Father's Name": "NIRANJAN YADAV",
+    "Mother's Name": "KAMALA DEVI",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-103",
+    "Father's Name": "ISWAR CHANDRA SAHOO",
+    "Mother's Name": "SAUDAMINI SAHOO",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-104",
+    "Father's Name": "NARENDRA BISWAL",
+    "Mother's Name": "BANITA BISWAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-105",
+    "Father's Name": "TAPAN KUMAR MUDULI",
+    "Mother's Name": "UMA MUDULI",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-106",
+    "Father's Name": "KALANDI BHATTA",
+    "Mother's Name": "KABITA BHATTA",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BC25-107",
+    "Father's Name": "SAHADEBA PRADHAN",
+    "Mother's Name": "SUSAMA PRADHAN",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BC25-108",
+    "Father's Name": "SAROJ KUMAR JENA",
+    "Mother's Name": "BISWABHARATI JENA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-109",
+    "Father's Name": "MANOJ KUMAR JENA",
+    "Mother's Name": "SANJUKTA JENA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BC25-110",
+    "Father's Name": "MANAS RANJAN PRADHAN",
+    "Mother's Name": "KANAK PRADHAN",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-001",
+    "Father's Name": "SUBASH CHANDRA BISWAL",
+    "Mother's Name": "ROHITBALA BISWAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-002",
+    "Father's Name": "PRAVANJAN SAHOO",
+    "Mother's Name": "KAMINI SAHOO",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-003",
+    "Father's Name": "DURYODHAN BISWAL",
+    "Mother's Name": "RATNAMANI BISWAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-004",
+    "Father's Name": "RANJIT PADHY",
+    "Mother's Name": "JYOTSNA RANI PADHY",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(B)25-005",
+    "Father's Name": "ALEKHA PARIMANIK",
+    "Mother's Name": "PRABHATI DUTTA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-007",
+    "Father's Name": "NIRANJAN BEHERA",
+    "Mother's Name": "KADAMBINI BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(B)25-008",
+    "Father's Name": "GAGAN BIHARI PARIDA",
+    "Mother's Name": "SABITA PARIDA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-009",
+    "Father's Name": "TRILOCHAN SETHY",
+    "Mother's Name": "BHARATI SETHY",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(B)25-010",
+    "Father's Name": "PRIYABRATA PATRA",
+    "Mother's Name": "PRIYANKA PATRA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(B)25-012",
+    "Father's Name": "NIRANJAN BARIK",
+    "Mother's Name": "SUMITRA BARIK",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(B)25-013",
+    "Father's Name": "BHABAGRAHI MALLICK",
+    "Mother's Name": "JAYANTI MALLICK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(B)25-014",
+    "Father's Name": "KALIM SHA",
+    "Mother's Name": "MOSINA LESA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(B)25-015",
+    "Father's Name": "BIJAYA MOHANTY",
+    "Mother's Name": "RASMITA MOHANTY",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-016",
+    "Father's Name": "PURNA CHANDRA BARAL",
+    "Mother's Name": "RANJITA BARAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-018",
+    "Father's Name": "JAYAKRUSHNA BEHERA",
+    "Mother's Name": "MANI BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(B)25-019",
+    "Father's Name": "RADHAMOHAN NAYAK",
+    "Mother's Name": "LAXMIPRIYA NAYAK",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(B)25-020",
+    "Father's Name": "SANTOSH KUMAR MOHANTY",
+    "Mother's Name": "KALPALATA MOHANTY",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-021",
+    "Father's Name": "ULLASH BEHERA",
+    "Mother's Name": "PRAVATI BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(B)25-022",
+    "Father's Name": "SANATAN SAHOO",
+    "Mother's Name": "CHINMAYEE SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(B)25-023",
+    "Father's Name": "JAYANTA KUMAR NAYAK",
+    "Mother's Name": "PRIYAMBADA SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-024",
+    "Father's Name": "TAPAN PATI",
+    "Mother's Name": "KALPANA PATI",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(B)25-025",
+    "Father's Name": "DEBANDRA KUMAR SAHOO",
+    "Mother's Name": "SUMITRA SAHOO",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(B)25-026",
+    "Father's Name": "SAMIR RAY",
+    "Mother's Name": "SABITA RAY",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(B)25-027",
+    "Father's Name": "JOGENDRA BEHERA",
+    "Mother's Name": "SANJUKTA BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(B)25-028",
+    "Father's Name": "BASUDEV NOHARANA",
+    "Mother's Name": "GEETANJALI MOHARANA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(B)25-029",
+    "Father's Name": "TRILOCHAN BISWAL",
+    "Mother's Name": "REENA BISWAL",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(B)25-031",
+    "Father's Name": "ALOK KUMAR LENKA",
+    "Mother's Name": "DIPTIMAYEE SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-032",
+    "Father's Name": "BIJAYA KUMAR DAS",
+    "Mother's Name": "SASMITA DAS",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(B)25-033",
+    "Father's Name": "AMIYA KUMAR PRADHAN",
+    "Mother's Name": "SASMITA SWAIN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-034",
+    "Father's Name": "NARAYAN GOCHHAYAT",
+    "Mother's Name": "ANUSUYA GOCHHAYAT",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-037",
+    "Father's Name": "ABAYU MANDAL NAYAK",
+    "Mother's Name": "MINATI NAYAK",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(B)25-039",
+    "Father's Name": "SUDHIR KUMAR BEHERA",
+    "Mother's Name": "SAUDAMINI DAS",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-042",
+    "Father's Name": "BASANTA KUMAR MOHAPATRA",
+    "Mother's Name": "LAXMIPRIYA MOHAPATRA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-043",
+    "Father's Name": "BINAYA KUMAR KUJUR",
+    "Mother's Name": "ANITA KUJUR",
+    "Gender": "Female",
+    "Category": "ST"
+  },
+  {
+    "Roll No": "BS(B)25-044",
+    "Father's Name": "RANJAN SAHOO",
+    "Mother's Name": "BISHNUPRIYA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(B)25-045",
+    "Father's Name": "BIPIN BIHARI DAS",
+    "Mother's Name": "KHULANA DAS",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(B)25-047",
+    "Father's Name": "SUSANTA NAYAK",
+    "Mother's Name": "MANORAMA NAYAK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-049",
+    "Father's Name": "ABHINA MALICK",
+    "Mother's Name": "SAROJINI MALLICK",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(B)25-051",
+    "Father's Name": "NIRANJAN BEHERA",
+    "Mother's Name": "MINAKSHYEE BEHERA",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(B)25-055",
+    "Father's Name": "KAILASH CHANDRA MOHARANA",
+    "Mother's Name": "MALATI MOHARANA",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(B)25-057",
+    "Father's Name": "PRASANNA KUMAR BISWAL",
+    "Mother's Name": "NALINI PRAVA BISWAL",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-058",
+    "Father's Name": "RAMESH PARIDA",
+    "Mother's Name": "URMILLA PARIDA",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-060",
+    "Father's Name": "PRASANTA KUMAR DAS",
+    "Mother's Name": "MAMATA SAHU",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(B)25-061",
+    "Father's Name": "BIJAYA KUMAR NAYAK",
+    "Mother's Name": "DIPTIRANI NAYAK",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-062",
+    "Father's Name": "DEBENDRANATH BARIK",
+    "Mother's Name": "LOBHABATI BARIK",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-063",
+    "Father's Name": "RABINDRA PALEI",
+    "Mother's Name": "SABITA PALEI",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-064",
+    "Father's Name": "CHANDRAKANTA MOHANTY",
+    "Mother's Name": "BINODINI MOHANTY",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-065",
+    "Father's Name": "GOBARDHAN BARAL",
+    "Mother's Name": "LILINA BARAL",
+    "Gender": "Male",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(B)25-066",
+    "Father's Name": "SUDARSAN MALLIK",
+    "Mother's Name": "LAXMI MALLIK",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(B)25-067",
+    "Father's Name": "SRINIBAS PATRA",
+    "Mother's Name": "ANITA PATRA",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-068",
+    "Father's Name": "SANTOSH KUMAR SAHOO",
+    "Mother's Name": "RASMITA SAHOO",
+    "Gender": "Male",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-069",
+    "Father's Name": "PRAHLAD KHATOI",
+    "Mother's Name": "NIRUPAMA KHATOI",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-072",
+    "Father's Name": "NARAHARI MISHRA",
+    "Mother's Name": "SANJUNA MISHRA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(B)25-073",
+    "Father's Name": "SUBAS SWAIN",
+    "Mother's Name": "MANASI SWAIN",
+    "Gender": "Female",
+    "Category": "OBC"
+  },
+  {
+    "Roll No": "BS(B)25-074",
+    "Father's Name": "SANDIP KUMAR SAHOO",
+    "Mother's Name": "HARAPRIYA SAHOO",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-075",
+    "Father's Name": "NIRANJAN BEHERA",
+    "Mother's Name": "PRAVATI BEHERA",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(B)25-076",
+    "Father's Name": "SATYABAN RATH",
+    "Mother's Name": "SAROJA MISHRA",
+    "Gender": "Female",
+    "Category": "Gen"
+  },
+  {
+    "Roll No": "BS(B)25-077",
+    "Father's Name": "UPENDRA PRADHAN",
+    "Mother's Name": "SASMITA PRADHAN",
+    "Gender": "Female",
+    "Category": "SEBC"
+  },
+  {
+    "Roll No": "BS(B)25-078",
+    "Father's Name": "BENUDHAR KANDI",
+    "Mother's Name": "NAMITA KANDI",
+    "Gender": "Male",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(B)25-079",
+    "Father's Name": "SUKANTA MALLIK",
+    "Mother's Name": "MANARAMA MALLIK",
+    "Gender": "Female",
+    "Category": "SC"
+  },
+  {
+    "Roll No": "BS(B)25-080",
+    "Father's Name": "PURNA CHANDRA SAHOO",
+    "Mother's Name": "JHULANA SAHOO",
+    "Gender": "Male",
+    "Category": "OBC"
+  }
+]

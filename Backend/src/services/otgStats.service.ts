@@ -14,6 +14,7 @@ import {
   type SemesterStatistic,
   type StreamStatistic,
 } from "../domain/otgStats.js";
+import { readStudentGenders } from "../models/studentGender.model.js";
 import { ApiError } from "../utils/ApiError.js";
 
 type StudentRow = OtgSnapshot["ugStudents"][number];
@@ -61,6 +62,7 @@ function toStudent(document: Record<string, unknown>, rollKey: string): StudentR
   return {
     id: readId(document._id) ?? "",
     roll: usableRoll(readString(document, rollKey)),
+    collegeRollNo: readString(document, "collegeRollNo"),
     name: personName(readString(document, "name") ?? readString(document, "Name")),
     department: readString(document, "Department"),
     feeStream: readString(document, "feeStream"),
@@ -76,6 +78,7 @@ function toSheet(
   const roll = usableRoll(readString(document, "Autonomous Roll No"));
   return {
     roll,
+    collegeRollNo: readString(document, "collegeRollNo"),
     name: personName(
       readString(document, "name") ??
         readString(document, "Name") ??
@@ -115,6 +118,7 @@ function fromRepairResult(document: Record<string, unknown>): Record<string, unk
 async function loadRepairSnapshot(repairCollections: Set<string>): Promise<OtgSnapshot> {
   const projection = {
     autonomousRollNo: 1,
+    collegeRollNo: 1,
     name: 1,
     department: 1,
     stream: 1,
@@ -159,10 +163,18 @@ async function loadRepairSnapshot(repairCollections: Set<string>): Promise<OtgSn
     firstSemesterAdmissions: [],
     firstSemester2025Sheet: firstSemester2025.map((document) => toSheet(fromRepairResult(document), "Classification")),
     firstSemester2025Source: firstSemester2025.length > 0 ? `${COLLEGE_RESULT_DB}.1st-sem-2025` : null,
+    gendersBySheetRoll: new Map(),
   };
 }
 
 async function loadSnapshot(): Promise<OtgSnapshot> {
+  const gendersBySheetRoll = await readStudentGenders();
+  const snapshot = await readSnapshot();
+  snapshot.gendersBySheetRoll = gendersBySheetRoll;
+  return snapshot;
+}
+
+async function readSnapshot(): Promise<OtgSnapshot> {
   const [studentManagementCollections, studentPortalCollections, repairCollections] = await Promise.all([
     listCollectionNames(STUDENT_MANAGEMENT_DB),
     listCollectionNames(STUDENT_PORTAL_DB),
@@ -235,6 +247,7 @@ async function loadSnapshot(): Promise<OtgSnapshot> {
     readIfPresent(STUDENT_MANAGEMENT_DB, "ugstudents", studentManagementCollections.has("ugstudents"), {
       _id: 1,
       "Autonomous Roll No": 1,
+      collegeRollNo: 1,
       name: 1,
       Name: 1,
       Department: 1,
@@ -292,6 +305,7 @@ async function loadSnapshot(): Promise<OtgSnapshot> {
     firstSemesterAdmissions: firstSemesterAdmissions.map((document) => toSheet(document, null)),
     firstSemester2025Sheet: firstSemester2025.documents.map((document) => toSheet(document, "Classification")),
     firstSemester2025Source: firstSemester2025.source,
+    gendersBySheetRoll: new Map(),
   };
 }
 

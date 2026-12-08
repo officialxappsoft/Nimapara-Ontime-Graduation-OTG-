@@ -9,6 +9,7 @@
     "dev": "tsx watch src/server.ts",
     "start": "node dist/server.js",
     "build": "tsc -p tsconfig.json",
+    "seed:genders": "tsx src/scripts/seedStudentGenders.ts",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "keywords": [],

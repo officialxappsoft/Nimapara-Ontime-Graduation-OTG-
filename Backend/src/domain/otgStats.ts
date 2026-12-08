@@ -8,11 +8,24 @@ export type CountGroup = {
 
 export type ProgrammeStream = "Arts" | "Science" | "Commerce" | "BCA" | "BBA";
 
+export type StudentGenderValue = "Male" | "Female";
+
+export type StudentSheetProfile = {
+  gender: StudentGenderValue;
+  category: string | null;
+};
+
+export type DepartmentStudent = {
+  name: string;
+  gender: StudentGenderValue | null;
+  category: string | null;
+};
+
 export type DepartmentStatistic = {
   department: string;
   studentsAdmittedInFirstSemester: number;
   percentageOfStudentsPassed: number | null;
-  students: string[];
+  students: DepartmentStudent[];
 };
 
 export type StreamStatistic = {
@@ -73,6 +86,7 @@ export type OtgOverview = {
 type StudentRow = {
   id: string;
   roll: string | null;
+  collegeRollNo: string | null;
   name: string | null;
   department: string | null;
   feeStream: string | null;
@@ -88,6 +102,7 @@ type MarksheetRow = {
 
 type SheetRow = {
   roll: string | null;
+  collegeRollNo: string | null;
   name: string | null;
   department: string | null;
   classification: string | null;
@@ -107,6 +122,7 @@ export type OtgSnapshot = {
   firstSemesterAdmissions: SheetRow[];
   firstSemester2025Sheet: SheetRow[];
   firstSemester2025Source: string | null;
+  gendersBySheetRoll: Map<string, StudentSheetProfile>;
 };
 
 function normalizeLabel(value: string | null): string {
@@ -176,6 +192,8 @@ type DepartmentPerson = {
   stream: ProgrammeStream | null;
   department: string | null;
   name?: string | null;
+  gender?: StudentGenderValue | null;
+  category?: string | null;
   classification?: string | null;
 };
 
@@ -228,8 +246,10 @@ function withDepartments(
         percentageOfStudentsPassed:
           tally === null || tally.total === 0 ? null : percentage(tally.passed, tally.total),
         students: admittedStudents
-          .flatMap((row) => (row.name ? [row.name] : []))
-          .sort((left, right) => left.localeCompare(right, undefined, { sensitivity: "base" })),
+          .flatMap((row) =>
+            row.name ? [{ name: row.name, gender: row.gender ?? null, category: row.category ?? null }] : [],
+          )
+          .sort((left, right) => left.name.localeCompare(right.name, undefined, { sensitivity: "base" })),
       };
     });
 
@@ -411,6 +431,36 @@ function resultFields(semester: SemesterStatistic | undefined): Pick<
   };
 }
 
+const CATEGORY_LABELS: Record<string, string> = {
+  gen: "General",
+  obc: "OBC",
+  sc: "SC",
+  st: "ST",
+  others: "Others",
+};
+
+function categoryLabel(value: string | null): string | null {
+  if (!value) return null;
+  return CATEGORY_LABELS[value.toLowerCase()] ?? value;
+}
+
+function profileForCollegeRoll(
+  collegeRollNo: string | null,
+  genders: Map<string, StudentSheetProfile>,
+): StudentSheetProfile | null {
+  if (!collegeRollNo) return null;
+  const serialText = collegeRollNo.slice(collegeRollNo.lastIndexOf("-") + 1);
+  const serial = Number(serialText);
+  const needsScienceMarker = collegeRollNo.startsWith("BS") && !collegeRollNo.startsWith("BS(");
+  const sheetRoll =
+    needsScienceMarker && Number.isInteger(serial)
+      ? `${serial >= 500 ? "BS(B)" : "BS(P)"}${collegeRollNo.slice(2)}`
+      : collegeRollNo;
+  const profile = genders.get(sheetRoll);
+  if (!profile) return null;
+  return { gender: profile.gender, category: categoryLabel(profile.category) };
+}
+
 function rollsOf(students: StudentRow[]): Set<string> {
   const rolls = new Set<string>();
   for (const student of students) {
@@ -508,7 +558,15 @@ function build2025Batch(snapshot: OtgSnapshot): CohortStatistic | null {
       admissions.push(row);
       programmes.push(stream);
       if (stream && row.roll) streamByRoll.set(row.roll, stream);
-      people.push({ stream, department: row.department, name: row.name, classification: row.classification });
+      const profile = profileForCollegeRoll(row.collegeRollNo, snapshot.gendersBySheetRoll);
+      people.push({
+        stream,
+        department: row.department,
+        name: row.name,
+        classification: row.classification,
+        gender: profile?.gender ?? null,
+        category: profile?.category ?? null,
+      });
     }
     const admittedByStream = admissionCounts(programmes);
     const semester = sheetSemester(1, source, admissions, streamByRoll, admittedByStream, admissions.length);
@@ -732,11 +790,16 @@ function build2024Batch(snapshot: OtgSnapshot, missingInformation: string[]): Co
   }
 
   const ordered = semesters.sort((left, right) => left.semester - right.semester);
-  const admittedPeople = students.map((student) => ({
-    stream: streamByStudentId.get(student.id) ?? null,
-    department: student.department,
-    name: student.name,
-  }));
+  const admittedPeople = students.map((student) => {
+    const profile = profileForCollegeRoll(student.collegeRollNo, snapshot.gendersBySheetRoll);
+    return {
+      stream: streamByStudentId.get(student.id) ?? null,
+      department: student.department,
+      name: student.name,
+      gender: profile?.gender ?? null,
+      category: profile?.category ?? null,
+    };
+  });
   for (const semester of ordered) {
     if (semester.status !== "declared") continue;
     semester.streams = withDepartments(semester.streams, admittedPeople, departmentResults(semester.semester));

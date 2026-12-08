@@ -230,10 +230,19 @@ h1 {
   text-align: center;
 }
 
-.otg-table.names th:last-child,
+.otg-table.names th:nth-child(2),
 .otg-table.names td.student-name {
   text-align: left;
   padding-left: 22px;
+}
+
+.otg-table.names th.gender,
+.otg-table.names td.student-gender,
+.otg-table.names th.category,
+.otg-table.names td.student-category {
+  width: 120px;
+  text-align: center;
+  font-weight: 650;
 }
 
 .otg-table.names td.student-name {

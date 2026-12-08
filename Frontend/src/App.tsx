@@ -527,7 +527,7 @@ function StudentList({
   year: string | null;
   onBack: () => void;
 }) {
-  const names = department.students ?? [];
+  const students = department.students ?? [];
 
   return (
     <section className="roster">
@@ -540,8 +540,8 @@ function StudentList({
           <h1>{department.department}</h1>
         </div>
         <p className="roster-count">
-          <strong>{formatCount(names.length)}</strong>
-          <span>{names.length === 1 ? "Student" : "Students"}</span>
+          <strong>{formatCount(students.length)}</strong>
+          <span>{students.length === 1 ? "Student" : "Students"}</span>
         </p>
       </div>
       <div className="table-wrap">
@@ -550,19 +550,25 @@ function StudentList({
             <tr>
               <th className="serial">No.</th>
               <th>Name of the Student</th>
+              <th className="gender">Gender</th>
+              <th className="category">Category</th>
             </tr>
           </thead>
           <tbody>
-            {names.length === 0 ? (
+            {students.length === 0 ? (
               <tr>
                 <td className="serial">—</td>
                 <td className="student-name">No student names are stored for this department.</td>
+                <td className="student-gender">—</td>
+                <td className="student-category">—</td>
               </tr>
             ) : (
-              names.map((name, index) => (
+              students.map((student, index) => (
                 <tr key={`${department.department}-${index}`}>
                   <td className="serial">{String(index + 1).padStart(2, "0")}</td>
-                  <td className="student-name">{name}</td>
+                  <td className="student-name">{student.name}</td>
+                  <td className="student-gender">{student.gender ?? "—"}</td>
+                  <td className="student-category">{student.category ?? "—"}</td>
                 </tr>
               ))
             )}

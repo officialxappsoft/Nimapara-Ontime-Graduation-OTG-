@@ -1,8 +1,14 @@
+export type DepartmentStudent = {
+  name: string;
+  gender: "Male" | "Female" | null;
+  category: string | null;
+};
+
 export type DepartmentRow = {
   department: string;
   studentsAdmittedInFirstSemester: number;
   percentageOfStudentsPassed: number | null;
-  students: string[];
+  students: DepartmentStudent[];
 };
 
 export type StreamRow = {
